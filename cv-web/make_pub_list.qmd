@@ -1,93 +1,55 @@
 ---
-title: Create a reference list for the website and CV
+title: Maintaining the publication list
 ---
 
-```{r}
-library(bib2df)
-library(yaml)
-library(dplyr)
-library(data.table)
-library(scholar)
-```
+`data/publications.bib` is the master list of peer-reviewed journal articles. The website, the CV (`cv-tm.qmd`), the annual evaluations, and the promotion documents all read it. Nothing regenerates the file: new articles are added with `add_pub()`, and anything else is fixed by editing the file directly, so corrections stay.
 
-# Create a database of publications
+Two rules:
 
-## Get a list of publications from Google Scholar
+- Never change an existing citation key (e.g. `xiaofeili2023_23`): the TenurePackage documents cite them.
+- Every entry should have a DOI if the article has one.
 
 ```{r}
-#--- set my google scholar id ---#
-id <- "PxS7aU0AAAAJ"
-
-pub_data <-
-  scholar::get_publications(id) %>%
-  data.table() %>%
-  .[, category := "article"]
+#| include: false
+# works whether the working directory is Website/, Website/cv-web/, or PromotionTenure/
+tools_file <- c("../R/pub-tools.R", "R/pub-tools.R", "Website/R/pub-tools.R")
+source(tools_file[file.exists(tools_file)][1])
 ```
 
-## Get author information (full name). This is for a bib file.
+# 1. Find articles that are not in the bib yet
+
+`find_new_pubs()` asks [OpenAlex](https://openalex.org) for everything linked to my ORCID iD (`r orcid_id`) and lists the journal articles whose DOI or title is not in the bib. Preprints, conference papers, software, and similar items are returned separately in `$other`.
 
 ```{r}
-#--- get the full name of all the authors by publication ---#
-comp_authors <-
-  lapply(
-    pub_data$pubid,
-    \(x) {
-      data.table(
-        pubid = x,
-        comp_authors = get_complete_authors(id, x) %>%
-          attr("names")
-      )
-    }
-  ) %>%
-  rbindlist()
+new <- find_new_pubs()
 ```
 
-Merge with `pub_data` and replace "," with "and" to make them proper bib entries.
+OpenAlex usually picks up an article within a few weeks of publication. An accepted article that is not out yet will not appear; add it when it has a DOI.
+
+# 2. Add an article
+
+`add_pub()` downloads the article's metadata from Crossref (full author names, journal, volume, issue, pages, DOI) and appends an entry to the bib. It refuses anything Crossref does not list as a journal article, and anything already in the bib.
 
 ```{r}
-pub_data <- comp_authors[pub_data, on = .(pubid)]
-pub_data[, comp_authors := gsub(",", " and ", comp_authors)]
+#| eval: false
+add_pub("10.xxxx/xxxxx")
 ```
 
-## Get urls of the paper (this is for the web-version)
+The year recorded is the year of the print issue, or the year the article first appeared if there is no print issue yet. Check the new entry (e.g. with `git diff`), then render the website: the publication lists rebuild themselves.
+
+If the article has a GitHub repository, or should appear on a project page, edit `code_repos` or `project_lists` at the top of `../R/build-pub-listings.R`.
+
+# 3. Check the bib
+
+`check_bib()` flags entries without a DOI, author names that are initials only, and duplicate keys, DOIs, or titles. It also runs on every website render.
 
 ```{r}
-pub_urls <-
-  lapply(
-    1:nrow(pub_data),
-    function(x) get_publication_url(id, pub_data$pubid[x])
-  )
-
-pub_urls[sapply(pub_urls, function(x) length(x) == 0L)] <- NA
-
-pub_data$url <- unlist(pub_urls)
+check_bib()
 ```
 
-## Select articles (ignore irrelevant articles)
+To silence a check that cannot be fixed (an article that never had a DOI, an author known only by initials), add the key to `keys_without_doi` or `keys_with_initials_ok` in `../R/pub-tools.R`. Items that OpenAlex wrongly lists as journal articles go in `ignored_dois` there.
 
-```{r}
-pr_journal_ls <-
-  pub_data$journal %>%
-  unique() %>%
-  .[!stringr::str_detect(., "CSSA|Working|Chapman|HORIZON|Japanese|OSF|tmieno|SSRN|Illinois|Cornhusker|Abstract|SocArXiv|Proceeding|Unjournal|agriculture|AGU")] %>%
-  .[. != ""]
-```
+# Notes
 
-# Create a bib file for peer-reviewed journal articles
-
-```{r}
-pub_data[journal %in% pr_journal_ls, ] %>%
-  .[, author := NULL] %>%
-  setnames("comp_authors", "author") %>%
-  data.table() %>%
-   .[, BIBTEXKEY := sapply(AUTHOR, "[", 1)] %>%
-   .[, BIBTEXKEY := tolower(BIBTEXKEY) %>% gsub(" ", "", .)] %>%
-   .[, BIBTEXKEY := paste0(BIBTEXKEY, YEAR)] %>%
-   .[, group := .GRP, by = BIBTEXKEY] %>%
-   .[, BIBTEXKEY := paste0(BIBTEXKEY, "_", group)]
-  bib2df::df2bib(here::here("Website/cv-web/data/publications.bib"))
-```
-
-# Website publication lists
-
-The website's publication lists (`publications/publications.yml` and the `publications.yml` of each project page) are no longer written here. `R/build-pub-listings.R` builds them from `cv-web/data/publications.bib` automatically every time the website is rendered (it is the `pre-render` script in `_quarto.yml`). GitHub repository links and the journal lists that decide which papers appear on each project page are set at the top of that script.
+- Google Scholar is no longer used: it has no official interface and its metadata (abbreviated names, missing volumes and pages, wrong venues) caused most past errors in the bib.
+- `data/working-papers.bib` is not maintained by these tools; all four entries in it have since been published.

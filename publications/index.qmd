@@ -8,10 +8,17 @@ listing:
   template: ../_templates/pub-list.ejs
   fields: [title, authors, journal, year]
   sort: 'year desc'
-  sort-ui: false
+  sort-ui: [year, title, journal]
   filter-ui: true
   page-size: 100
   categories: false
+  field-display-names:
+    year: "Year (oldest first)"
+    title: "Title (A–Z)"
+    journal: "Journal (A–Z)"
+language:
+  # label of the "Default" entry in the sort menu (the `sort` order above)
+  listing-page-order-by-default: "Year (newest first)"
 ---
 
 This page presents all the peer-reviewed journal articles that I have authored or co-authored, newest first. For a full list of publications including books, blog posts, etc, please visit my google scholar page [here](https://scholar.google.com/citations?user=PxS7aU0AAAAJ). My recent publications that I led all include links to their respective GitHub repositories for reproducibility.

@@ -236,6 +236,22 @@ window.Quarto = {
 
 <div class="quarto-listing quarto-listing-container-custom" id="listing-listing">
 <div class="listing-actions-group">
+   <div class="input-group input-group-sm quarto-listing-sort">
+    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
+    <select id="listing-listing-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-listing'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
+      <option value="" disabled="" selected="" hidden="">Order By</option>
+      <option value="index" data-direction="asc">Year (newest first)</option>
+      <option value="listing-year" data-direction="asc">
+        Year (oldest first)
+      </option>
+      <option value="listing-title" data-direction="asc">
+        Title (A–Z)
+      </option>
+      <option value="listing-journal" data-direction="asc">
+        Journal (A–Z)
+      </option>
+    </select>
+  </div>
     <div class="input-group input-group-sm quarto-listing-filter">
       <span class="input-group-text"><i class="bi bi-search"></i></span>
       <input type="text" class="search form-control" placeholder="Filter">
@@ -244,396 +260,416 @@ window.Quarto = {
 <ol class="pub-list list">
 
 <li class="pub-item" data-index="0">
-  <div class="pub-title listing-title">Banning wildlife trade can boost the unregulated trade of threatened species</div>
-  <div class="pub-authors listing-authors">Takahiro Kubo, <strong>Taro Mieno</strong>, Shinya Uryu, Saeko Terada, and Diogo Veríssimo</div>
-  <div class="pub-venue"><em class="listing-journal">Conservation Letters</em>, <span class="listing-year">2025</span></div>
+  <div class="pub-title listing-title">Advanced data analytics for on-farm experimentation: methods, challenges, and opportunities for modern agronomic decision making</div>
+  <div class="pub-authors listing-authors">Takashi S. T. Tanaka, André F Colaço, <strong>Taro Mieno</strong>, and Simon S. Riley</div>
+  <div class="pub-venue"><em class="listing-journal">Plant Production Science</em>, <span class="listing-year">2026</span></div>
   <div class="pub-links">
-    <a href="https://conbio.onlinelibrary.wiley.com/doi/abs/10.1111/conl.13077"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1080/1343943x.2026.2664854"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="1">
-  <div class="pub-title listing-title">Combining two sources of on‐farm experimentation data to predict optimal site‐specific nitrogen rates</div>
-  <div class="pub-authors listing-authors">G Cole Patterson, B Wade Brorsen, Davood Poursina, <strong>Taro Mieno</strong>, Brittani K Edge, and Emerson D Nafziger</div>
-  <div class="pub-venue"><em class="listing-journal">Agronomy Journal</em>, <span class="listing-year">2025</span></div>
+  <div class="pub-title listing-title">Long-term impacts of land retirement on groundwater nitrate concentrations</div>
+  <div class="pub-authors listing-authors">D Harshanee Jayasekera, Richard T Melstrom, and <strong>Taro Mieno</strong></div>
+  <div class="pub-venue"><em class="listing-journal">Environmental Research: Water</em>, <span class="listing-year">2026</span></div>
   <div class="pub-links">
-    <a href="https://acsess.onlinelibrary.wiley.com/doi/abs/10.1002/agj2.70226"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1088/3033-4942/aea593"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="2">
-  <div class="pub-title listing-title">Measuring the estimation bias of yield response to N using combined on‐farm experiment data</div>
-  <div class="pub-authors listing-authors">Qianqian Du, <strong>Taro Mieno</strong>, and David S Bullock</div>
-  <div class="pub-venue"><em class="listing-journal">Journal of the Agricultural and Applied Economics Association</em>, <span class="listing-year">2025</span></div>
+  <div class="pub-title listing-title">Banning wildlife trade can boost the unregulated trade of threatened species</div>
+  <div class="pub-authors listing-authors">Takahiro Kubo, <strong>Taro Mieno</strong>, Shinya Uryu, Saeko Terada, and Diogo Veríssimo</div>
+  <div class="pub-venue"><em class="listing-journal">Conservation Letters</em>, <span class="listing-year">2025</span></div>
   <div class="pub-links">
-    <a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/jaa2.70015"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1111/conl.13077"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="3">
-  <div class="pub-title listing-title">Optimizing precision conservation with on-farm precision experiment data: The role of crop insurance and spatially variable profit</div>
-  <div class="pub-authors listing-authors">Badri Khanal, <strong>Taro Mieno</strong>, Karina Schoengold, and David S Bullock</div>
-  <div class="pub-venue"><em class="listing-journal">Science of the Total Environment</em>, <span class="listing-year">2025</span></div>
+  <div class="pub-title listing-title">Combining two sources of on‐farm experimentation data to predict optimal site‐specific nitrogen rates</div>
+  <div class="pub-authors listing-authors">G Cole Patterson, B Wade Brorsen, Davood Poursina, <strong>Taro Mieno</strong>, Brittani K Edge, and Emerson D Nafziger</div>
+  <div class="pub-venue"><em class="listing-journal">Agronomy Journal</em>, <span class="listing-year">2025</span></div>
   <div class="pub-links">
-    <a href="https://www.sciencedirect.com/science/article/pii/S0048969725009519"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1002/agj2.70226"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="4">
-  <div class="pub-title listing-title">Quadratic-plateau geographically weighted regression model for estimating site-specific economically optimal input rates</div>
-  <div class="pub-authors listing-authors">Chishan Zhang, Xiaofei Li, <strong>Taro Mieno</strong>, Chunyuan Diao, and David S Bullock</div>
-  <div class="pub-venue"><em class="listing-journal">Computers and Electronics in Agriculture</em>, <span class="listing-year">2025</span></div>
+  <div class="pub-title listing-title">Measuring the estimation bias of yield response to N using combined on‐farm experiment data</div>
+  <div class="pub-authors listing-authors">Qianqian Du, <strong>Taro Mieno</strong>, and David S Bullock</div>
+  <div class="pub-venue"><em class="listing-journal">Journal of the Agricultural and Applied Economics Association</em>, <span class="listing-year">2025</span></div>
   <div class="pub-links">
-    <a href="https://www.sciencedirect.com/science/article/pii/S0168169925007616"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1002/jaa2.70015"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="5">
-  <div class="pub-title listing-title">Site-specific drivers of sensor-based nitrogen management in on-farm corn and wheat experiments</div>
-  <div class="pub-authors listing-authors">Pablo Paccioretti, Laila Puntel, Mariano Córdoba, <strong>Taro Mieno</strong>, Richard Ferguson, Joe Luck, Laura Thompson, and Guillermo Balboa</div>
-  <div class="pub-venue"><em class="listing-journal">Frontiers in Agronomy</em>, <span class="listing-year">2025</span></div>
+  <div class="pub-title listing-title">Optimizing precision conservation with on-farm precision experiment data: The role of crop insurance and spatially variable profit</div>
+  <div class="pub-authors listing-authors">Badri Khanal, <strong>Taro Mieno</strong>, Karina Schoengold, and David S Bullock</div>
+  <div class="pub-venue"><em class="listing-journal">Science of the Total Environment</em>, <span class="listing-year">2025</span></div>
   <div class="pub-links">
-    <a href="https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2025.1651522/full"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1016/j.scitotenv.2025.179315"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="6">
-  <div class="pub-title listing-title">Aquifer depletion exacerbates agricultural drought losses in the US High Plains</div>
-  <div class="pub-authors listing-authors"><strong>Taro Mieno</strong>, Timothy Foster, Shunkei Kakimoto, and Nicholas Brozović</div>
-  <div class="pub-venue"><em class="listing-journal">Nature Water</em>, <span class="listing-year">2024</span></div>
+  <div class="pub-title listing-title">Quadratic-plateau geographically weighted regression model for estimating site-specific economically optimal input rates</div>
+  <div class="pub-authors listing-authors">Chishan Zhang, Xiaofei Li, <strong>Taro Mieno</strong>, Chunyuan Diao, and David S Bullock</div>
+  <div class="pub-venue"><em class="listing-journal">Computers and Electronics in Agriculture</em>, <span class="listing-year">2025</span></div>
   <div class="pub-links">
-    <a href="https://www.nature.com/articles/s44221-023-00173-7"><i class="bi bi-file-earmark-text"></i> Paper</a>
-    <a href="https://github.com/tmieno2/Drought-Production-Risk-Aquifer"><i class="bi bi-github"></i> Code</a>
+    <a href="https://doi.org/10.1016/j.compag.2025.110655"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    
   </div>
 </li>
 
 <li class="pub-item" data-index="7">
-  <div class="pub-title listing-title">Bias in economic evaluation of variable rate application based on geographically weighted regression models with misspecified functional form</div>
-  <div class="pub-authors listing-authors"><strong>Taro Mieno</strong>, Xiaofei Li, and David S Bullock</div>
-  <div class="pub-venue"><em class="listing-journal">Journal of the Agricultural and Applied Economics Association</em>, <span class="listing-year">2024</span></div>
+  <div class="pub-title listing-title">Site-specific drivers of sensor-based nitrogen management in on-farm corn and wheat experiments</div>
+  <div class="pub-authors listing-authors">Pablo Paccioretti, Laila Puntel, Mariano Córdoba, <strong>Taro Mieno</strong>, Richard Ferguson, Joe Luck, Laura Thompson, and Guillermo Balboa</div>
+  <div class="pub-venue"><em class="listing-journal">Frontiers in Agronomy</em>, <span class="listing-year">2025</span></div>
   <div class="pub-links">
-    <a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/jaa2.102"><i class="bi bi-file-earmark-text"></i> Paper</a>
-    <a href="https://github.com/tmieno2/GWR_value"><i class="bi bi-github"></i> Code</a>
+    <a href="https://doi.org/10.3389/fagro.2025.1651522"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    
   </div>
 </li>
 
 <li class="pub-item" data-index="8">
-  <div class="pub-title listing-title">Can machine learning models provide accurate fertilizer recommendations?</div>
-  <div class="pub-authors listing-authors">Takashi ST Tanaka, Gerard BM Heuvelink, <strong>Taro Mieno</strong>, and David S Bullock</div>
-  <div class="pub-venue"><em class="listing-journal">Precision Agriculture</em>, <span class="listing-year">2024</span></div>
+  <div class="pub-title listing-title">Aquifer depletion exacerbates agricultural drought losses in the US High Plains</div>
+  <div class="pub-authors listing-authors"><strong>Taro Mieno</strong>, Timothy Foster, Shunkei Kakimoto, and Nicholas Brozović</div>
+  <div class="pub-venue"><em class="listing-journal">Nature Water</em>, <span class="listing-year">2024</span></div>
   <div class="pub-links">
-    <a href="https://link.springer.com/article/10.1007/s11119-024-10136-x"><i class="bi bi-file-earmark-text"></i> Paper</a>
-    
+    <a href="https://doi.org/10.1038/s44221-023-00173-7"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://github.com/tmieno2/Drought-Production-Risk-Aquifer"><i class="bi bi-github"></i> Code</a>
   </div>
 </li>
 
 <li class="pub-item" data-index="9">
-  <div class="pub-title listing-title">Leveraging digital agriculture for on-farm testing of technologies</div>
-  <div class="pub-authors listing-authors">Laila A Puntel, Laura J Thompson, and <strong>Taro Mieno</strong></div>
-  <div class="pub-venue"><em class="listing-journal">Frontiers in Agronomy</em>, <span class="listing-year">2024</span></div>
+  <div class="pub-title listing-title">Bias in economic evaluation of variable rate application based on geographically weighted regression models with misspecified functional form</div>
+  <div class="pub-authors listing-authors"><strong>Taro Mieno</strong>, Xiaofei Li, and David S Bullock</div>
+  <div class="pub-venue"><em class="listing-journal">Journal of the Agricultural and Applied Economics Association</em>, <span class="listing-year">2024</span></div>
   <div class="pub-links">
-    <a href="https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2024.1234232/full"><i class="bi bi-file-earmark-text"></i> Paper</a>
-    
+    <a href="https://doi.org/10.1002/jaa2.102"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://github.com/tmieno2/GWR_value"><i class="bi bi-github"></i> Code</a>
   </div>
 </li>
 
 <li class="pub-item" data-index="10">
-  <div class="pub-title listing-title">Assessing performance of empirical models for forecasting crop responses to variable fertilizer rates using on-farm precision experimentation</div>
-  <div class="pub-authors listing-authors">Paul B Hegedus, Bruce D Maxwell, and <strong>Taro Mieno</strong></div>
-  <div class="pub-venue"><em class="listing-journal">Precision Agriculture</em>, <span class="listing-year">2023</span></div>
+  <div class="pub-title listing-title">Can machine learning models provide accurate fertilizer recommendations?</div>
+  <div class="pub-authors listing-authors">Takashi ST Tanaka, Gerard BM Heuvelink, <strong>Taro Mieno</strong>, and David S Bullock</div>
+  <div class="pub-venue"><em class="listing-journal">Precision Agriculture</em>, <span class="listing-year">2024</span></div>
   <div class="pub-links">
-    <a href="https://link.springer.com/article/10.1007/s11119-022-09968-2"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1007/s11119-024-10136-x"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="11">
-  <div class="pub-title listing-title">Predicting site-specific economic optimal nitrogen rate using machine learning methods and on-farm precision experimentation</div>
-  <div class="pub-authors listing-authors">Alfonso De Lara, <strong>Taro Mieno</strong>, Joe D Luck, and Laila A Puntel</div>
-  <div class="pub-venue"><em class="listing-journal">Precision Agriculture</em>, <span class="listing-year">2023</span></div>
+  <div class="pub-title listing-title">Leveraging digital agriculture for on-farm testing of technologies</div>
+  <div class="pub-authors listing-authors">Laila A Puntel, Laura J Thompson, and <strong>Taro Mieno</strong></div>
+  <div class="pub-venue"><em class="listing-journal">Frontiers in Agronomy</em>, <span class="listing-year">2024</span></div>
   <div class="pub-links">
-    <a href="https://link.springer.com/article/10.1007/s11119-023-10018-8"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.3389/fagro.2024.1234232"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="12">
-  <div class="pub-title listing-title">The economic performances of different trial designs in on-farm precision experimentation: a Monte Carlo evaluation</div>
-  <div class="pub-authors listing-authors">Xiaofei Li, <strong>Taro Mieno</strong>, and David S Bullock</div>
+  <div class="pub-title listing-title">Assessing performance of empirical models for forecasting crop responses to variable fertilizer rates using on-farm precision experimentation</div>
+  <div class="pub-authors listing-authors">Paul B Hegedus, Bruce D Maxwell, and <strong>Taro Mieno</strong></div>
   <div class="pub-venue"><em class="listing-journal">Precision Agriculture</em>, <span class="listing-year">2023</span></div>
   <div class="pub-links">
-    <a href="https://link.springer.com/article/10.1007/s11119-023-10050-8"><i class="bi bi-file-earmark-text"></i> Paper</a>
-    <a href="https://github.com/tmieno2/Econ_Trial_Design_PA"><i class="bi bi-github"></i> Code</a>
+    <a href="https://doi.org/10.1007/s11119-022-09968-2"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    
   </div>
 </li>
 
 <li class="pub-item" data-index="13">
-  <div class="pub-title listing-title">The gendered impacts of index-insurance on food-consumption: Evidence from southern Ethiopia</div>
-  <div class="pub-authors listing-authors">Anne G Timu, Christopher R Gustafson, and <strong>Taro Mieno</strong></div>
-  <div class="pub-venue"><em class="listing-journal">Climate Services</em>, <span class="listing-year">2023</span></div>
+  <div class="pub-title listing-title">Predicting site-specific economic optimal nitrogen rate using machine learning methods and on-farm precision experimentation</div>
+  <div class="pub-authors listing-authors">Alfonso De Lara, <strong>Taro Mieno</strong>, Joe D Luck, and Laila A Puntel</div>
+  <div class="pub-venue"><em class="listing-journal">Precision Agriculture</em>, <span class="listing-year">2023</span></div>
   <div class="pub-links">
-    <a href="https://www.sciencedirect.com/science/article/pii/S240588072300016X"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1007/s11119-023-10018-8"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="14">
-  <div class="pub-title listing-title">Toward an effective approach for on-farm experimentation: lessons learned from a case study of fertilizer application optimization in Japan</div>
-  <div class="pub-authors listing-authors">Takashi ST Tanaka, <strong>Taro Mieno</strong>, Ryoya Tanabe, Tsutomu Matsui, and David S Bullock</div>
+  <div class="pub-title listing-title">The economic performances of different trial designs in on-farm precision experimentation: a Monte Carlo evaluation</div>
+  <div class="pub-authors listing-authors">Xiaofei Li, <strong>Taro Mieno</strong>, and David S Bullock</div>
   <div class="pub-venue"><em class="listing-journal">Precision Agriculture</em>, <span class="listing-year">2023</span></div>
   <div class="pub-links">
-    <a href="https://link.springer.com/article/10.1007/s11119-023-10029-5"><i class="bi bi-file-earmark-text"></i> Paper</a>
-    
+    <a href="https://doi.org/10.1007/s11119-023-10050-8"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://github.com/tmieno2/Econ_Trial_Design_PA"><i class="bi bi-github"></i> Code</a>
   </div>
 </li>
 
 <li class="pub-item" data-index="15">
-  <div class="pub-title listing-title">Causal forest approach for site-specific input management via on-farm precision experimentation</div>
-  <div class="pub-authors listing-authors">Shunkei Kakimoto, <strong>Taro Mieno</strong>, Takashi ST Tanaka, and David S Bullock</div>
-  <div class="pub-venue"><em class="listing-journal">Computers and Electronics in Agriculture</em>, <span class="listing-year">2022</span></div>
+  <div class="pub-title listing-title">The gendered impacts of index-insurance on food-consumption: Evidence from southern Ethiopia</div>
+  <div class="pub-authors listing-authors">Anne G Timu, Christopher R Gustafson, and <strong>Taro Mieno</strong></div>
+  <div class="pub-venue"><em class="listing-journal">Climate Services</em>, <span class="listing-year">2023</span></div>
   <div class="pub-links">
-    <a href="https://www.sciencedirect.com/science/article/pii/S0168169922004811"><i class="bi bi-file-earmark-text"></i> Paper</a>
-    <a href="https://github.com/tmieno2/CF_for_VRA"><i class="bi bi-github"></i> Code</a>
+    <a href="https://doi.org/10.1016/j.cliser.2023.100355"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    
   </div>
 </li>
 
 <li class="pub-item" data-index="16">
-  <div class="pub-title listing-title">Simulated dataset of corn response to nitrogen over thousands of fields and multiple years in Illinois</div>
-  <div class="pub-authors listing-authors">German Mandrini, Sotirios V Archontoulis, Cameron M Pittelkow, <strong>Taro Mieno</strong>, and Nicolas F Martin</div>
-  <div class="pub-venue"><em class="listing-journal">Data in Brief</em>, <span class="listing-year">2022</span></div>
+  <div class="pub-title listing-title">Toward an effective approach for on-farm experimentation: lessons learned from a case study of fertilizer application optimization in Japan</div>
+  <div class="pub-authors listing-authors">Takashi ST Tanaka, <strong>Taro Mieno</strong>, Ryoya Tanabe, Tsutomu Matsui, and David S Bullock</div>
+  <div class="pub-venue"><em class="listing-journal">Precision Agriculture</em>, <span class="listing-year">2023</span></div>
   <div class="pub-links">
-    <a href="https://www.sciencedirect.com/science/article/pii/S2352340921010283"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1007/s11119-023-10029-5"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="17">
-  <div class="pub-title listing-title">The impact of policy design on willingness to pay for ecosystem services from prairie strips</div>
-  <div class="pub-authors listing-authors">Badri Khanal, Karina Schoengold, <strong>Taro Mieno</strong>, and Lisa Schulte Moore</div>
-  <div class="pub-venue"><em class="listing-journal">Journal of the Agricultural and Applied Economics Association</em>, <span class="listing-year">2022</span></div>
+  <div class="pub-title listing-title">Causal forest approach for site-specific input management via on-farm precision experimentation</div>
+  <div class="pub-authors listing-authors">Shunkei Kakimoto, <strong>Taro Mieno</strong>, Takashi ST Tanaka, and David S Bullock</div>
+  <div class="pub-venue"><em class="listing-journal">Computers and Electronics in Agriculture</em>, <span class="listing-year">2022</span></div>
   <div class="pub-links">
-    <a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/jaa2.33"><i class="bi bi-file-earmark-text"></i> Paper</a>
-    
+    <a href="https://doi.org/10.1016/j.compag.2022.107164"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://github.com/tmieno2/CF_for_VRA"><i class="bi bi-github"></i> Code</a>
   </div>
 </li>
 
 <li class="pub-item" data-index="18">
-  <div class="pub-title listing-title">The potential for moral hazard behavior in irrigation decisions under crop insurance</div>
-  <div class="pub-authors listing-authors">Paloch Suchato, <strong>Taro Mieno</strong>, Karina Schoengold, and Timothy Foster</div>
-  <div class="pub-venue"><em class="listing-journal">Agricultural Economics</em>, <span class="listing-year">2022</span></div>
+  <div class="pub-title listing-title">Simulated dataset of corn response to nitrogen over thousands of fields and multiple years in Illinois</div>
+  <div class="pub-authors listing-authors">German Mandrini, Sotirios V Archontoulis, Cameron M Pittelkow, <strong>Taro Mieno</strong>, and Nicolas F Martin</div>
+  <div class="pub-venue"><em class="listing-journal">Data in Brief</em>, <span class="listing-year">2022</span></div>
   <div class="pub-links">
-    <a href="https://onlinelibrary.wiley.com/doi/abs/10.1111/agec.12676"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1016/j.dib.2021.107753"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="19">
-  <div class="pub-title listing-title">The role of search frictions and trading ratios in tradable permit markets</div>
-  <div class="pub-authors listing-authors">Mani Rouhi Rad, <strong>Taro Mieno</strong>, and Nicholas Brozović</div>
-  <div class="pub-venue"><em class="listing-journal">Environmental and Resource Economics</em>, <span class="listing-year">2022</span></div>
+  <div class="pub-title listing-title">The impact of policy design on willingness to pay for ecosystem services from prairie strips</div>
+  <div class="pub-authors listing-authors">Badri Khanal, Karina Schoengold, <strong>Taro Mieno</strong>, and Lisa Schulte Moore</div>
+  <div class="pub-venue"><em class="listing-journal">Journal of the Agricultural and Applied Economics Association</em>, <span class="listing-year">2022</span></div>
   <div class="pub-links">
-    <a href="https://link.springer.com/article/10.1007/s10640-022-00664-3"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1002/jaa2.33"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="20">
-  <div class="pub-title listing-title">An economic evaluation of site-specific input application Rx maps: evaluation framework and case study</div>
-  <div class="pub-authors listing-authors">Grant Gardner, <strong>Taro Mieno</strong>, and David S Bullock</div>
-  <div class="pub-venue"><em class="listing-journal">Precision Agriculture</em>, <span class="listing-year">2021</span></div>
+  <div class="pub-title listing-title">The potential for moral hazard behavior in irrigation decisions under crop insurance</div>
+  <div class="pub-authors listing-authors">Paloch Suchato, <strong>Taro Mieno</strong>, Karina Schoengold, and Timothy Foster</div>
+  <div class="pub-venue"><em class="listing-journal">Agricultural Economics</em>, <span class="listing-year">2022</span></div>
   <div class="pub-links">
-    <a href="https://link.springer.com/article/10.1007/s11119-021-09785-z"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1111/agec.12676"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="21">
-  <div class="pub-title listing-title">Gender, environmental issues and policy: An examination of the views of male and female economists</div>
-  <div class="pub-authors listing-authors">Ann Mari May, Mary G McGarvey, Christopher R Gustafson, and <strong>Taro Mieno</strong></div>
-  <div class="pub-venue"><em class="listing-journal">Ecological Economics</em>, <span class="listing-year">2021</span></div>
+  <div class="pub-title listing-title">The role of search frictions and trading ratios in tradable permit markets</div>
+  <div class="pub-authors listing-authors">Mani Rouhi Rad, <strong>Taro Mieno</strong>, and Nicholas Brozović</div>
+  <div class="pub-venue"><em class="listing-journal">Environmental and Resource Economics</em>, <span class="listing-year">2022</span></div>
   <div class="pub-links">
-    <a href="https://www.sciencedirect.com/science/article/pii/S0921800919318981"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1007/s10640-022-00664-3"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="22">
-  <div class="pub-title listing-title">Hydrologic‐economic trade‐offs in groundwater allocation policy design</div>
-  <div class="pub-authors listing-authors">Richael Young, Timothy Foster, <strong>Taro Mieno</strong>, Albert Valocchi, and Nicholas Brozović</div>
-  <div class="pub-venue"><em class="listing-journal">Water Resources Research</em>, <span class="listing-year">2021</span></div>
+  <div class="pub-title listing-title">An economic evaluation of site-specific input application Rx maps: evaluation framework and case study</div>
+  <div class="pub-authors listing-authors">Grant Gardner, <strong>Taro Mieno</strong>, and David S Bullock</div>
+  <div class="pub-venue"><em class="listing-journal">Precision Agriculture</em>, <span class="listing-year">2021</span></div>
   <div class="pub-links">
-    <a href="https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2020WR027941"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1007/s11119-021-09785-z"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="23">
-  <div class="pub-title listing-title">The effect of soil-moisture uncertainty on irrigation water use and farm profits</div>
-  <div class="pub-authors listing-authors">TD Kelly, Timothy Foster, David M Schultz, and <strong>Taro Mieno</strong></div>
-  <div class="pub-venue"><em class="listing-journal">Advances in Water Resources</em>, <span class="listing-year">2021</span></div>
+  <div class="pub-title listing-title">Gender, environmental issues and policy: An examination of the views of male and female economists</div>
+  <div class="pub-authors listing-authors">Ann Mari May, Mary G McGarvey, Christopher R Gustafson, and <strong>Taro Mieno</strong></div>
+  <div class="pub-venue"><em class="listing-journal">Ecological Economics</em>, <span class="listing-year">2021</span></div>
   <div class="pub-links">
-    <a href="https://www.sciencedirect.com/science/article/pii/S0309170821001378"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1016/j.ecolecon.2020.106877"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="24">
-  <div class="pub-title listing-title">The importance of well yield in groundwater demand specifications</div>
-  <div class="pub-authors listing-authors"><strong>Taro Mieno</strong>, Mani Rouhi Rad, Jordan F Suter, and R Aaron Hrozencik</div>
-  <div class="pub-venue"><em class="listing-journal">Land Economics</em>, <span class="listing-year">2021</span></div>
+  <div class="pub-title listing-title">Hydrologic‐economic trade‐offs in groundwater allocation policy design</div>
+  <div class="pub-authors listing-authors">Richael Young, Timothy Foster, <strong>Taro Mieno</strong>, Albert Valocchi, and Nicholas Brozović</div>
+  <div class="pub-venue"><em class="listing-journal">Water Resources Research</em>, <span class="listing-year">2021</span></div>
   <div class="pub-links">
-    <a href="https://le.uwpress.org/content/97/3/672.short"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1029/2020wr027941"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="25">
-  <div class="pub-title listing-title">Understanding differences between static and dynamic nitrogen fertilizer tools using simulation modeling</div>
-  <div class="pub-authors listing-authors">German Mandrini, Cameron M Pittelkow, Sotirios V Archontoulis, <strong>Taro Mieno</strong>, and Nicolas F Martin</div>
-  <div class="pub-venue"><em class="listing-journal">Agricultural Systems</em>, <span class="listing-year">2021</span></div>
+  <div class="pub-title listing-title">The effect of soil-moisture uncertainty on irrigation water use and farm profits</div>
+  <div class="pub-authors listing-authors">TD Kelly, Timothy Foster, David M Schultz, and <strong>Taro Mieno</strong></div>
+  <div class="pub-venue"><em class="listing-journal">Advances in Water Resources</em>, <span class="listing-year">2021</span></div>
   <div class="pub-links">
-    <a href="https://www.sciencedirect.com/science/article/pii/S0308521X21002286"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1016/j.advwatres.2021.103982"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="26">
-  <div class="pub-title listing-title">What determines the success and failure of environmental crowdfunding?</div>
-  <div class="pub-authors listing-authors">Takahiro Kubo, Diogo Veríssimo, Shinya Uryu, <strong>Taro Mieno</strong>, and Douglas MacMillan</div>
-  <div class="pub-venue"><em class="listing-journal">Ambio</em>, <span class="listing-year">2021</span></div>
+  <div class="pub-title listing-title">The importance of well yield in groundwater demand specifications</div>
+  <div class="pub-authors listing-authors"><strong>Taro Mieno</strong>, Mani Rouhi Rad, Jordan F Suter, and R Aaron Hrozencik</div>
+  <div class="pub-venue"><em class="listing-journal">Land Economics</em>, <span class="listing-year">2021</span></div>
   <div class="pub-links">
-    <a href="https://link.springer.com/article/10.1007/s13280-021-01522-0"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.3368/le.97.3.672"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="27">
-  <div class="pub-title listing-title">Effects of instantaneous groundwater availability on irrigated agriculture and implications for aquifer management</div>
-  <div class="pub-authors listing-authors">Mani Rouhi Rad, Nicholas Brozović, Timothy Foster, and <strong>Taro Mieno</strong></div>
-  <div class="pub-venue"><em class="listing-journal">Resource and Energy Economics</em>, <span class="listing-year">2020</span></div>
+  <div class="pub-title listing-title">Understanding differences between static and dynamic nitrogen fertilizer tools using simulation modeling</div>
+  <div class="pub-authors listing-authors">German Mandrini, Cameron M Pittelkow, Sotirios V Archontoulis, <strong>Taro Mieno</strong>, and Nicolas F Martin</div>
+  <div class="pub-venue"><em class="listing-journal">Agricultural Systems</em>, <span class="listing-year">2021</span></div>
   <div class="pub-links">
-    <a href="https://www.sciencedirect.com/science/article/pii/S0928765518303816"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1016/j.agsy.2021.103275"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="28">
-  <div class="pub-title listing-title">Gold in them Tha-R hills: A review of R packages for exploratory data analysis</div>
-  <div class="pub-authors listing-authors">Kota Minegishi and <strong>Taro Mieno</strong></div>
-  <div class="pub-venue"><em class="listing-journal">Applied Economics Teaching Resources (AETR)</em>, <span class="listing-year">2020</span></div>
+  <div class="pub-title listing-title">What determines the success and failure of environmental crowdfunding?</div>
+  <div class="pub-authors listing-authors">Takahiro Kubo, Diogo Veríssimo, Shinya Uryu, <strong>Taro Mieno</strong>, and Douglas MacMillan</div>
+  <div class="pub-venue"><em class="listing-journal">Ambio</em>, <span class="listing-year">2021</span></div>
   <div class="pub-links">
-    <a href="https://ageconsearch.umn.edu/record/303913/"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1007/s13280-021-01522-0"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="29">
-  <div class="pub-title listing-title">Satellite‐based monitoring of irrigation water use: Assessing measurement errors and their implications for agricultural water management policy</div>
-  <div class="pub-authors listing-authors">Timothy Foster, <strong>Taro Mieno</strong>, and N Brozović</div>
-  <div class="pub-venue"><em class="listing-journal">Water Resources Research</em>, <span class="listing-year">2020</span></div>
+  <div class="pub-title listing-title">Effects of instantaneous groundwater availability on irrigated agriculture and implications for aquifer management</div>
+  <div class="pub-authors listing-authors">Mani Rouhi Rad, Nicholas Brozović, Timothy Foster, and <strong>Taro Mieno</strong></div>
+  <div class="pub-venue"><em class="listing-journal">Resource and Energy Economics</em>, <span class="listing-year">2020</span></div>
   <div class="pub-links">
-    <a href="https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2020WR028378"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1016/j.reseneeco.2019.101129"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="30">
-  <div class="pub-title listing-title">The value of conducting on-farm field trials using precision agriculture technology: a theory and simulations</div>
-  <div class="pub-authors listing-authors">David S Bullock, <strong>Taro Mieno</strong>, and Jaeseok Hwang</div>
-  <div class="pub-venue"><em class="listing-journal">Precision Agriculture</em>, <span class="listing-year">2020</span></div>
+  <div class="pub-title listing-title">Gold in them Tha-R hills: A review of R packages for exploratory data analysis</div>
+  <div class="pub-authors listing-authors">Kota Minegishi and <strong>Taro Mieno</strong></div>
+  <div class="pub-venue"><em class="listing-journal">Applied Economics Teaching Resources (AETR)</em>, <span class="listing-year">2020</span></div>
   <div class="pub-links">
-    <a href="https://link.springer.com/article/10.1007/s11119-019-09706-1"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.22004/ag.econ.303913"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="31">
-  <div class="pub-title listing-title">The impact of land cover on groundwater recharge in the High Plains: An application to the Conservation Reserve Program</div>
-  <div class="pub-authors listing-authors">Dylan Riley, <strong>Taro Mieno</strong>, Karina Schoengold, and Nicholas Brozović</div>
-  <div class="pub-venue"><em class="listing-journal">Science of the Total Environment</em>, <span class="listing-year">2019</span></div>
+  <div class="pub-title listing-title">Satellite‐based monitoring of irrigation water use: Assessing measurement errors and their implications for agricultural water management policy</div>
+  <div class="pub-authors listing-authors">Timothy Foster, <strong>Taro Mieno</strong>, and Nicholas Brozović</div>
+  <div class="pub-venue"><em class="listing-journal">Water Resources Research</em>, <span class="listing-year">2020</span></div>
   <div class="pub-links">
-    <a href="https://www.sciencedirect.com/science/article/pii/S0048969719338215"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1029/2020wr028378"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="32">
-  <div class="pub-title listing-title">Wildlife viewing: The impact of money-back guarantees</div>
-  <div class="pub-authors listing-authors">Takahiro Kubo, <strong>Taro Mieno</strong>, and Koichi Kuriyama</div>
-  <div class="pub-venue"><em class="listing-journal">Tourism Management</em>, <span class="listing-year">2019</span></div>
+  <div class="pub-title listing-title">The value of conducting on-farm field trials using precision agriculture technology: a theory and simulations</div>
+  <div class="pub-authors listing-authors">David S Bullock, <strong>Taro Mieno</strong>, and Jaeseok Hwang</div>
+  <div class="pub-venue"><em class="listing-journal">Precision Agriculture</em>, <span class="listing-year">2020</span></div>
   <div class="pub-links">
-    <a href="https://www.sciencedirect.com/science/article/pii/S0261517718301213"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1007/s11119-019-09706-1"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="33">
-  <div class="pub-title listing-title">Input use under crop insurance: the role of actual production history</div>
-  <div class="pub-authors listing-authors"><strong>Taro Mieno</strong>, Cory G Walters, and Lilyan E Fulginiti</div>
-  <div class="pub-venue"><em class="listing-journal">American Journal of Agricultural Economics</em>, <span class="listing-year">2018</span></div>
+  <div class="pub-title listing-title">The impact of land cover on groundwater recharge in the High Plains: An application to the Conservation Reserve Program</div>
+  <div class="pub-authors listing-authors">Dylan Riley, <strong>Taro Mieno</strong>, Karina Schoengold, and Nicholas Brozović</div>
+  <div class="pub-venue"><em class="listing-journal">Science of the Total Environment</em>, <span class="listing-year">2019</span></div>
   <div class="pub-links">
-    <a href="https://academic.oup.com/ajae/article/100/5/1469/5045605"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1016/j.scitotenv.2019.133871"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="34">
-  <div class="pub-title listing-title">Price elasticity of groundwater demand: attenuation and amplification bias due to incomplete information</div>
-  <div class="pub-authors listing-authors"><strong>Taro Mieno</strong> and Nicholas Brozović</div>
-  <div class="pub-venue"><em class="listing-journal">American Journal of Agricultural Economics</em>, <span class="listing-year">2017</span></div>
+  <div class="pub-title listing-title">Wildlife viewing: The impact of money-back guarantees</div>
+  <div class="pub-authors listing-authors">Takahiro Kubo, <strong>Taro Mieno</strong>, and Koichi Kuriyama</div>
+  <div class="pub-venue"><em class="listing-journal">Tourism Management</em>, <span class="listing-year">2019</span></div>
   <div class="pub-links">
-    <a href="https://academic.oup.com/ajae/article-abstract/99/2/401/2755005"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1016/j.tourman.2018.06.010"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="35">
-  <div class="pub-title listing-title">Which livestock production claims matter most to consumers?</div>
-  <div class="pub-authors listing-authors">Brenna Ellison, Kathleen Brooks, and <strong>Taro Mieno</strong></div>
-  <div class="pub-venue"><em class="listing-journal">Agriculture and Human Values</em>, <span class="listing-year">2017</span></div>
+  <div class="pub-title listing-title">Input use under crop insurance: the role of actual production history</div>
+  <div class="pub-authors listing-authors"><strong>Taro Mieno</strong>, Cory G Walters, and Lilyan E Fulginiti</div>
+  <div class="pub-venue"><em class="listing-journal">American Journal of Agricultural Economics</em>, <span class="listing-year">2018</span></div>
   <div class="pub-links">
-    <a href="https://link.springer.com/article/10.1007/s10460-017-9777-9"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1093/ajae/aay040"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="36">
-  <div class="pub-title listing-title">Heterogeneous preferences for social trail use in the urban forest: A latent class model</div>
-  <div class="pub-authors listing-authors"><strong>Taro Mieno</strong>, Yasushi Shoji, Tetsuya Aikoh, Arne Arnberger, and Renate Eder</div>
-  <div class="pub-venue"><em class="listing-journal">Urban Forestry &amp; Urban Greening</em>, <span class="listing-year">2016</span></div>
+  <div class="pub-title listing-title">Price elasticity of groundwater demand: attenuation and amplification bias due to incomplete information</div>
+  <div class="pub-authors listing-authors"><strong>Taro Mieno</strong> and Nicholas Brozović</div>
+  <div class="pub-venue"><em class="listing-journal">American Journal of Agricultural Economics</em>, <span class="listing-year">2017</span></div>
   <div class="pub-links">
-    <a href="https://www.sciencedirect.com/science/article/pii/S1618866715300212"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1093/ajae/aaw089"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="37">
-  <div class="pub-title listing-title">Residential Demand for Water in the Chicago Metropolitan Area</div>
-  <div class="pub-authors listing-authors"><strong>Taro Mieno</strong> and John B Braden</div>
-  <div class="pub-venue"><em class="listing-journal">JAWRA Journal of the American Water Resources Association</em>, <span class="listing-year">2011</span></div>
+  <div class="pub-title listing-title">Which livestock production claims matter most to consumers?</div>
+  <div class="pub-authors listing-authors">Brenna Ellison, Kathleen Brooks, and <strong>Taro Mieno</strong></div>
+  <div class="pub-venue"><em class="listing-journal">Agriculture and Human Values</em>, <span class="listing-year">2017</span></div>
   <div class="pub-links">
-    <a href="https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1752-1688.2011.00536.x"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1007/s10460-017-9777-9"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="38">
-  <div class="pub-title listing-title">How many people should be in the urban forest? A comparison of trail preferences of Vienna and Sapporo forest visitor segments</div>
-  <div class="pub-authors listing-authors">Arne Arnberger, Tetsuya Aikoh, Renate Eder, Yasushi Shoji, and <strong>Taro Mieno</strong></div>
-  <div class="pub-venue"><em class="listing-journal">Urban Forestry &amp; Urban Greening</em>, <span class="listing-year">2010</span></div>
+  <div class="pub-title listing-title">Heterogeneous preferences for social trail use in the urban forest: A latent class model</div>
+  <div class="pub-authors listing-authors"><strong>Taro Mieno</strong>, Yasushi Shoji, Tetsuya Aikoh, Arne Arnberger, and Renate Eder</div>
+  <div class="pub-venue"><em class="listing-journal">Urban Forestry &amp; Urban Greening</em>, <span class="listing-year">2016</span></div>
   <div class="pub-links">
-    <a href="https://www.sciencedirect.com/science/article/pii/S1618866710000038"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://doi.org/10.1016/j.ufug.2016.06.016"><i class="bi bi-file-earmark-text"></i> Paper</a>
     
   </div>
 </li>
 
 <li class="pub-item" data-index="39">
+  <div class="pub-title listing-title">Residential Demand for Water in the Chicago Metropolitan Area</div>
+  <div class="pub-authors listing-authors"><strong>Taro Mieno</strong> and John B Braden</div>
+  <div class="pub-venue"><em class="listing-journal">JAWRA Journal of the American Water Resources Association</em>, <span class="listing-year">2011</span></div>
+  <div class="pub-links">
+    <a href="https://doi.org/10.1111/j.1752-1688.2011.00536.x"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    
+  </div>
+</li>
+
+<li class="pub-item" data-index="40">
+  <div class="pub-title listing-title">How many people should be in the urban forest? A comparison of trail preferences of Vienna and Sapporo forest visitor segments</div>
+  <div class="pub-authors listing-authors">Arne Arnberger, Tetsuya Aikoh, Renate Eder, Yasushi Shoji, and <strong>Taro Mieno</strong></div>
+  <div class="pub-venue"><em class="listing-journal">Urban Forestry &amp; Urban Greening</em>, <span class="listing-year">2010</span></div>
+  <div class="pub-links">
+    <a href="https://doi.org/10.1016/j.ufug.2010.01.002"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    
+  </div>
+</li>
+
+<li class="pub-item" data-index="41">
   <div class="pub-title listing-title">Providing quality recreation experiences in Japan</div>
   <div class="pub-authors listing-authors">Yasushi Shoji, Yohei Mitani, <strong>Taro Mieno</strong>, and Koichi Kuriyama</div>
   <div class="pub-venue"><em class="listing-journal">Economics Bulletin</em>, <span class="listing-year">2008</span></div>

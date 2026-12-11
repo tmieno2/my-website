@@ -8,10 +8,17 @@ listing:
     template: ../../_templates/pub-list.ejs
     fields: [title, authors, journal, year]
     sort: 'year desc'
-    sort-ui: false
-    filter-ui: false
+    sort-ui: [year, title, journal]
+    filter-ui: true
     page-size: 100
     categories: false
+    field-display-names:
+      year: "Year (oldest first)"
+      title: "Title (A–Z)"
+      journal: "Journal (A–Z)"
+language:
+  # label of the "Default" entry in the sort menu (the `sort` order above)
+  listing-page-order-by-default: "Year (newest first)"
 ---
 
 ![](center-pivot.jpg)

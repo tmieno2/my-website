@@ -33,7 +33,8 @@ project_lists <- list(
       "Computers and Electronics in Agriculture",
       "Agricultural Systems",
       "Precision Agriculture",
-      "Agronomy Journal"
+      "Agronomy Journal",
+      "Plant Production Science"
     ),
     exclude = character()
   ),
@@ -46,7 +47,8 @@ project_lists <- list(
       "Land Economics",
       "Nature Water",
       "Agricultural Economics",
-      "Environmental and Resource Economics"
+      "Environmental and Resource Economics",
+      "Environmental Research: Water"
     ),
     exclude = c("Input use under")
   )
@@ -88,20 +90,24 @@ write_listing <- function(pubs, file) {
 
 # ---------------------------------------------------------------------------
 
-bib_lines <- readLines(bib_file, encoding = "UTF-8")
-n_entries <- sum(grepl("^\\s*@", bib_lines))
+source("R/pub-tools.R") # read_pubs(), check_bib()
 
-bib <- suppressMessages(suppressWarnings(bib2df::bib2df(bib_file)))
-if (nrow(bib) != n_entries) {
-  stop("bib2df read ", nrow(bib), " entries but ", bib_file, " has ", n_entries)
-}
+bib <- read_pubs(bib_file)
+
+# report problems in the bib (missing DOIs, initials-only names, duplicates)
+problems <- check_bib(bib_file, quiet = TRUE)
+if (length(problems)) message("publications.bib: ", paste(problems, collapse = "\n  "))
+
+# link to the DOI when there is one
+doi <- if ("DOI" %in% names(bib)) bib$DOI else NA_character_
+url <- if ("URL" %in% names(bib)) bib$URL else NA_character_
 
 pubs <- data.frame(
   title = trimws(bib$TITLE),
   authors = vapply(bib$AUTHOR, format_authors, character(1)),
   year = as.integer(bib$YEAR),
   journal = trimws(bib$JOURNAL),
-  paper_url = bib$URL,
+  paper_url = ifelse(is.na(doi), url, paste0("https://doi.org/", doi)),
   code_url = NA_character_,
   stringsAsFactors = FALSE
 )
