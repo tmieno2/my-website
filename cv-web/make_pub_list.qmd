@@ -4,10 +4,13 @@ title: Maintaining the publication list
 
 `data/publications.bib` is the master list of peer-reviewed journal articles. The website, the CV (`cv-tm.qmd`), the annual evaluations, and the promotion documents all read it. Nothing regenerates the file: new articles are added with `add_pub()`, and anything else is fixed by editing the file directly, so corrections stay.
 
-Two rules:
+Rules:
 
 - Never change an existing citation key (e.g. `xiaofeili2023_23`): the TenurePackage documents cite them.
+- `YEAR` is the year the article first appeared (usually online). It is set when the article is added and never changes afterwards, so a paper is never counted in two different years.
 - Every entry should have a DOI if the article has one.
+
+**When to run this:** once a year before the annual evaluation (`AnnualEvaluation/gen-cv.qmd` starts with these steps), and whenever a new article comes out. The website and the CV only read the bib, so they keep working even if OpenAlex or Crossref change or are down.
 
 ```{r}
 #| include: false
@@ -18,13 +21,13 @@ source(tools_file[file.exists(tools_file)][1])
 
 # 1. Find articles that are not in the bib yet
 
-`find_new_pubs()` asks [OpenAlex](https://openalex.org) for everything linked to my ORCID iD (`r orcid_id`) and lists the journal articles whose DOI or title is not in the bib. Preprints, conference papers, software, and similar items are returned separately in `$other`.
+`find_new_pubs()` searches [OpenAlex](https://openalex.org) and Crossref for everything linked to my ORCID iD (`r orcid_id`) and lists the journal articles whose DOI or title is not in the bib. Preprints, conference papers, software, and similar items are returned separately in `$other`. If one of the two services is down, it searches the other and says so.
 
 ```{r}
 new <- find_new_pubs()
 ```
 
-OpenAlex usually picks up an article within a few weeks of publication. An accepted article that is not out yet will not appear; add it when it has a DOI.
+An article appears once it has a DOI; an accepted article that is not out yet will not. If an article is missing (e.g. a publisher did not link it to my ORCID), add it by DOI anyway.
 
 # 2. Add an article
 
@@ -35,13 +38,21 @@ OpenAlex usually picks up an article within a few weeks of publication. An accep
 add_pub("10.xxxx/xxxxx")
 ```
 
-The year recorded is the year of the print issue, or the year the article first appeared if there is no print issue yet. Check the new entry (e.g. with `git diff`), then render the website: the publication lists rebuild themselves.
+Author names that Crossref gives as initials are filled in from OpenAlex when possible. Check the new entry (e.g. with `git diff`), then render the website: the publication lists rebuild themselves.
 
 If the article has a GitHub repository, or should appear on a project page, edit `code_repos` or `project_lists` at the top of `../R/build-pub-listings.R`.
 
-# 3. Check the bib
+# 3. Complete articles that were added online first
 
-`check_bib()` flags entries without a DOI, author names that are initials only, and duplicate keys, DOIs, or titles. It also runs on every website render.
+An article added before it is in an issue has no volume or pages yet. `update_pubs()` looks those entries up again and fills in what is missing; it never changes anything already there (including the year).
+
+```{r}
+update_pubs()
+```
+
+# 4. Check the bib
+
+`check_bib()` flags entries without a DOI, entries still missing volume/pages, author names that are initials only, duplicate keys, DOIs, or titles, and Dropbox "conflicted copy" files next to the bib (edits in those are invisible to everything that reads the bib). It runs on every website render.
 
 ```{r}
 check_bib()
