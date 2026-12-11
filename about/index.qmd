@@ -1,7 +1,7 @@
 ---
 title: "Taro Mieno"
 subtitle: Associate Professor,<br>University of Nebraska-Lincoln
-image: headshot.jpg
+image: ../headshot.jpg
 about:
   template: trestles
   image-width: 14em
@@ -21,28 +21,23 @@ listing:
   - id: publication
     contents: 
       - "../publications/publications.yml"
+    template: ../_templates/pub-list.ejs
+    fields: [title, authors, journal, year]
     sort: year desc
-    type: grid
-    grid-columns: 1
     categories: false
     sort-ui: false
     filter-ui: false
     max-items: 3
-    image-height: "200"
-    field-display-names:
-      year: Year
-      journal: Journal
-      title_with_link: Title
   - id: project
     contents: 
       - "../projects/*/index.qmd"
-    sort: date desc
+    sort: order
     type: grid
-    grid-columns: 2
+    grid-columns: 3
     categories: false
     sort-ui: false
     filter-ui: false
-    max-items: 2
+    max-items: 3
     image-height: "100"
 format: 
   html: 
@@ -53,8 +48,8 @@ format:
 
 **Work Experience**
 
-+ Associate Professor \| University of Nebraska-Lincoln \| 2020 - present
-+ Assistant Professor \| University of Nebraska-Lincoln \| 2015 - 2020
++ Associate Professor \| University of Nebraska-Lincoln \| 2021 - present
++ Assistant Professor \| University of Nebraska-Lincoln \| 2015 - 2021
 
 **Education**
 

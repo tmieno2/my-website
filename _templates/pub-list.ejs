@@ -1,0 +1,17 @@
+```{=html}
+<ol class="pub-list list">
+<% for (const item of items) {
+  const nameParts = String(item.authors || "").split("Taro Mieno");
+%>
+<li class="pub-item" <%= metadataAttrs(item) %>>
+  <div class="pub-title listing-title"><%- item.title %></div>
+  <div class="pub-authors listing-authors"><%- nameParts[0] %><% for (let k = 1; k < nameParts.length; k++) { %><strong>Taro Mieno</strong><%- nameParts[k] %><% } %></div>
+  <div class="pub-venue"><em class="listing-journal"><%- item.journal %></em>, <span class="listing-year"><%- item.year %></span></div>
+  <div class="pub-links">
+    <% if (item.paper_url) { %><a href="<%- item.paper_url %>"><i class="bi bi-file-earmark-text"></i> Paper</a><% } %>
+    <% if (item.code_url) { %><a href="<%- item.code_url %>"><i class="bi bi-github"></i> Code</a><% } %>
+  </div>
+</li>
+<% } %>
+</ol>
+```

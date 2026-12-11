@@ -2,42 +2,56 @@
   {
     "category": "editor",
     "name": "Associate Editor: American Journal of Agricultural Economics",
-    "year": "2022-2024"
+    "year_start": "2022",
+    "year_end": "2024"
   },
   {
     "category": "unl",
     "name": "Ph.D. Microeconomics Qualifying Exam Grader",
-    "year": "2021-2024"
+    "year_start": "2021",
+    "year_end": "present"
   },
   {
     "category": "unl",
     "name": "Member, Graduate Committee",
-    "year": "2016-present"
+    "year_start": "2016",
+    "year_end": "2025"
+  },
+  {
+    "category": "unl",
+    "name": "Chair, Graduate Committee",
+    "year_start": "2025",
+    "year_end": "present"
   },
   {
     "category": "unl",
     "name": "Member, Working Environment Committee",
-    "year": "2023-present"
+    "year_start": "2023",
+    "year_end": "2025"
   },
   {
     "category": "unl",
     "name": "Member, Search Committee for Farm Analytics, Dept. of Agricultural Economics",
-    "year": "2016"
+    "year_start": "2016",
+    "year_end": "2016"
   },
   {
     "category": "unl",
     "name": "Member, Search Committee for Ecological Economics and Resilience, Dept. of Agricultural Economics and School of Natural Resources",
-    "year": "2020"
+    "year_start": "2020",
+    "year_end": "2020"
   },
   {
     "category": "unl",
     "name": "Chair, Search Committee for Water Economist, Daugherty Water for Food Global Institute",
-    "year": "2020"
+    "year_start": "2020",
+    "year_end": "2020"
   },
   {
     "category": "unl",
     "name": "Member, Search Committee for GIS Specialist, Dept. of Agronomy and Horticulture",
-    "year": "2022"
+    "year_start": "2022",
+    "year_end": "2022"
   }
 ]
 

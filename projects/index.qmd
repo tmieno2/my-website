@@ -2,6 +2,7 @@
 title: Projects
 listing:
   contents: /
+  sort: order
   type: grid
   max-description-length: 400
   grid-columns: 2

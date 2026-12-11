@@ -1,21 +1,17 @@
 ---
 title: Data Intensive Farm Management (DIFM)
-path: https://publish.illinois.edu/data-intensive-farm-managment/
 image: trial-design.jpg
-# description: >
-#     This project builds cyber-infrastructure to design and conduct on-farm randomized agricultural input trials, analyze the data, and create actionable input management reports.
+order: 1 # position in the project listings (Projects and About pages)
 listing:
   - id: precision-ag-research
     contents: publications.yml
-    page-size: 20
+    template: ../../_templates/pub-list.ejs
+    fields: [title, authors, journal, year]
     sort: 'year desc'
-    type: table
+    sort-ui: false
+    filter-ui: false
+    page-size: 100
     categories: false
-    fields: [year, title_with_link, journal]
-    field-display-names:
-      year: Year
-      journal: Journal
-      title_with_link: Title
 ---
 
 ![](trial-design.jpg)

@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.32">
+<meta name="generator" content="quarto-1.7.31">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -38,10 +38,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-e1a5c8363afafaef2c763b6775fbf3ca.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-dff32e3136e3a7789238916a6786f736.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-f8ccd9d961f95a88e5c47c4ed26c7e2c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -79,9 +79,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-year','listing-title_with_link','listing-journal',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-title','listing-authors','listing-journal','listing-year',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-title_with_link","listing-year","listing-journal"],
+      searchColumns: ["listing-title","listing-authors","listing-year","listing-journal","listing-paper_url","listing-code_url"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -245,207 +245,140 @@ window.Quarto = {
 </section>
 <section id="relevant-publications" class="level1">
 <h1>Relevant Publications</h1>
-<div id="listing-precision-ag-research" class="quarto-listing quarto-listing-container-table">
-<div class="listing-actions-group">
-   <div class="input-group input-group-sm quarto-listing-sort">
-    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
-    <select id="listing-precision-ag-research-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-precision-ag-research'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
-      <option value="" disabled="" selected="" hidden="">Order By</option>
-      <option value="index" data-direction="asc">Default</option>
-      <option value="listing-title_with_link" data-direction="asc">
-        Title
-      </option>
-      <option value="listing-year" data-direction="asc">
-        Year
-      </option>
-      <option value="listing-journal" data-direction="asc">
-        Journal
-      </option>
-    </select>
+<div id="listing-precision-ag-research" class="quarto-listing quarto-listing-container-custom">
+<ol class="pub-list list">
+
+<li class="pub-item" data-index="0">
+  <div class="pub-title listing-title">Combining two sources of on‐farm experimentation data to predict optimal site‐specific nitrogen rates</div>
+  <div class="pub-authors listing-authors">G Cole Patterson, B Wade Brorsen, Davood Poursina, <strong>Taro Mieno</strong>, Brittani K Edge, and Emerson D Nafziger</div>
+  <div class="pub-venue"><em class="listing-journal">Agronomy Journal</em>, <span class="listing-year">2025</span></div>
+  <div class="pub-links">
+    <a href="https://acsess.onlinelibrary.wiley.com/doi/abs/10.1002/agj2.70226"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    
   </div>
-    <div class="input-group input-group-sm quarto-listing-filter">
-      <span class="input-group-text"><i class="bi bi-search"></i></span>
-      <input type="text" class="search form-control" placeholder="Filter">
-    </div>
-</div>
-<table class="quarto-listing-table table">
-<thead>
-<tr>
+</li>
 
-<th>
-<a class="sort" data-sort="listing-year" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Year</a>
-</th>
+<li class="pub-item" data-index="1">
+  <div class="pub-title listing-title">Quadratic-plateau geographically weighted regression model for estimating site-specific economically optimal input rates</div>
+  <div class="pub-authors listing-authors">Chishan Zhang, Xiaofei Li, <strong>Taro Mieno</strong>, Chunyuan Diao, and David S Bullock</div>
+  <div class="pub-venue"><em class="listing-journal">Computers and Electronics in Agriculture</em>, <span class="listing-year">2025</span></div>
+  <div class="pub-links">
+    <a href="https://www.sciencedirect.com/science/article/pii/S0168169925007616"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    
+  </div>
+</li>
 
-<th>
-<a class="sort" data-sort="listing-title_with_link" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Title</a>
-</th>
+<li class="pub-item" data-index="2">
+  <div class="pub-title listing-title">Site-specific drivers of sensor-based nitrogen management in on-farm corn and wheat experiments</div>
+  <div class="pub-authors listing-authors">Pablo Paccioretti, Laila Puntel, Mariano Córdoba, <strong>Taro Mieno</strong>, Richard Ferguson, Joe Luck, Laura Thompson, and Guillermo Balboa</div>
+  <div class="pub-venue"><em class="listing-journal">Frontiers in Agronomy</em>, <span class="listing-year">2025</span></div>
+  <div class="pub-links">
+    <a href="https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2025.1651522/full"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    
+  </div>
+</li>
 
-<th>
-<a class="sort" data-sort="listing-journal" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Journal</a>
-</th>
+<li class="pub-item" data-index="3">
+  <div class="pub-title listing-title">Can machine learning models provide accurate fertilizer recommendations?</div>
+  <div class="pub-authors listing-authors">Takashi ST Tanaka, Gerard BM Heuvelink, <strong>Taro Mieno</strong>, and David S Bullock</div>
+  <div class="pub-venue"><em class="listing-journal">Precision Agriculture</em>, <span class="listing-year">2024</span></div>
+  <div class="pub-links">
+    <a href="https://link.springer.com/article/10.1007/s11119-024-10136-x"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    
+  </div>
+</li>
 
-</tr>
-</thead>
-<tbody class="list">
+<li class="pub-item" data-index="4">
+  <div class="pub-title listing-title">Leveraging digital agriculture for on-farm testing of technologies</div>
+  <div class="pub-authors listing-authors">Laila A Puntel, Laura J Thompson, and <strong>Taro Mieno</strong></div>
+  <div class="pub-venue"><em class="listing-journal">Frontiers in Agronomy</em>, <span class="listing-year">2024</span></div>
+  <div class="pub-links">
+    <a href="https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2024.1234232/full"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    
+  </div>
+</li>
 
-<tr data-index="0">
-<td>
-<span class="listing-year">2025</span>
-</td>
-<td>
-<span class="listing-title_with_link">Quadratic-plateau geographically weighted regression model for estimating site-specific economically optimal input rates (<a href="https://www.sciencedirect.com/science/article/pii/S0168169925007616">Paper</a>)</span>
-</td>
-<td>
-<span class="listing-journal">Computers and Electronics in Agriculture</span>
-</td>
+<li class="pub-item" data-index="5">
+  <div class="pub-title listing-title">Assessing performance of empirical models for forecasting crop responses to variable fertilizer rates using on-farm precision experimentation</div>
+  <div class="pub-authors listing-authors">Paul B Hegedus, Bruce D Maxwell, and <strong>Taro Mieno</strong></div>
+  <div class="pub-venue"><em class="listing-journal">Precision Agriculture</em>, <span class="listing-year">2023</span></div>
+  <div class="pub-links">
+    <a href="https://link.springer.com/article/10.1007/s11119-022-09968-2"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    
+  </div>
+</li>
 
-</tr>
+<li class="pub-item" data-index="6">
+  <div class="pub-title listing-title">Predicting site-specific economic optimal nitrogen rate using machine learning methods and on-farm precision experimentation</div>
+  <div class="pub-authors listing-authors">Alfonso De Lara, <strong>Taro Mieno</strong>, Joe D Luck, and Laila A Puntel</div>
+  <div class="pub-venue"><em class="listing-journal">Precision Agriculture</em>, <span class="listing-year">2023</span></div>
+  <div class="pub-links">
+    <a href="https://link.springer.com/article/10.1007/s11119-023-10018-8"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    
+  </div>
+</li>
 
-<tr data-index="1">
-<td>
-<span class="listing-year">2025</span>
-</td>
-<td>
-<span class="listing-title_with_link">Site-specific drivers of sensor-based nitrogen management in on-farm corn and wheat experiments (<a href="https://www.frontiersin.org/%20journals/agronomy/articles/10.3389/fagro.2025.1651522/abstract">Paper</a>)</span>
-</td>
-<td>
-<span class="listing-journal">Frontiers in Agronomy</span>
-</td>
+<li class="pub-item" data-index="7">
+  <div class="pub-title listing-title">The economic performances of different trial designs in on-farm precision experimentation: a Monte Carlo evaluation</div>
+  <div class="pub-authors listing-authors">Xiaofei Li, <strong>Taro Mieno</strong>, and David S Bullock</div>
+  <div class="pub-venue"><em class="listing-journal">Precision Agriculture</em>, <span class="listing-year">2023</span></div>
+  <div class="pub-links">
+    <a href="https://link.springer.com/article/10.1007/s11119-023-10050-8"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://github.com/tmieno2/Econ_Trial_Design_PA"><i class="bi bi-github"></i> Code</a>
+  </div>
+</li>
 
-</tr>
+<li class="pub-item" data-index="8">
+  <div class="pub-title listing-title">Toward an effective approach for on-farm experimentation: lessons learned from a case study of fertilizer application optimization in Japan</div>
+  <div class="pub-authors listing-authors">Takashi ST Tanaka, <strong>Taro Mieno</strong>, Ryoya Tanabe, Tsutomu Matsui, and David S Bullock</div>
+  <div class="pub-venue"><em class="listing-journal">Precision Agriculture</em>, <span class="listing-year">2023</span></div>
+  <div class="pub-links">
+    <a href="https://link.springer.com/article/10.1007/s11119-023-10029-5"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    
+  </div>
+</li>
 
-<tr data-index="2">
-<td>
-<span class="listing-year">2024</span>
-</td>
-<td>
-<span class="listing-title_with_link">Can machine learning models provide accurate fertilizer recommendations? (<a href="https://link.springer.com/article/10.1007/s11119-024-10136-x">Paper</a>)</span>
-</td>
-<td>
-<span class="listing-journal">Precision Agriculture</span>
-</td>
+<li class="pub-item" data-index="9">
+  <div class="pub-title listing-title">Causal forest approach for site-specific input management via on-farm precision experimentation</div>
+  <div class="pub-authors listing-authors">Shunkei Kakimoto, <strong>Taro Mieno</strong>, Takashi ST Tanaka, and David S Bullock</div>
+  <div class="pub-venue"><em class="listing-journal">Computers and Electronics in Agriculture</em>, <span class="listing-year">2022</span></div>
+  <div class="pub-links">
+    <a href="https://www.sciencedirect.com/science/article/pii/S0168169922004811"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    <a href="https://github.com/tmieno2/CF_for_VRA"><i class="bi bi-github"></i> Code</a>
+  </div>
+</li>
 
-</tr>
+<li class="pub-item" data-index="10">
+  <div class="pub-title listing-title">An economic evaluation of site-specific input application Rx maps: evaluation framework and case study</div>
+  <div class="pub-authors listing-authors">Grant Gardner, <strong>Taro Mieno</strong>, and David S Bullock</div>
+  <div class="pub-venue"><em class="listing-journal">Precision Agriculture</em>, <span class="listing-year">2021</span></div>
+  <div class="pub-links">
+    <a href="https://link.springer.com/article/10.1007/s11119-021-09785-z"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    
+  </div>
+</li>
 
-<tr data-index="3">
-<td>
-<span class="listing-year">2024</span>
-</td>
-<td>
-<span class="listing-title_with_link">Leveraging digital agriculture for on-farm testing of technologies (<a href="https://www.frontiersin.org/%20journals/agronomy/articles/10.3389/fagro.2024.1234232/full">Paper</a>)</span>
-</td>
-<td>
-<span class="listing-journal">Frontiers in Agronomy</span>
-</td>
+<li class="pub-item" data-index="11">
+  <div class="pub-title listing-title">Understanding differences between static and dynamic nitrogen fertilizer tools using simulation modeling</div>
+  <div class="pub-authors listing-authors">German Mandrini, Cameron M Pittelkow, Sotirios V Archontoulis, <strong>Taro Mieno</strong>, and Nicolas F Martin</div>
+  <div class="pub-venue"><em class="listing-journal">Agricultural Systems</em>, <span class="listing-year">2021</span></div>
+  <div class="pub-links">
+    <a href="https://www.sciencedirect.com/science/article/pii/S0308521X21002286"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    
+  </div>
+</li>
 
-</tr>
+<li class="pub-item" data-index="12">
+  <div class="pub-title listing-title">The value of conducting on-farm field trials using precision agriculture technology: a theory and simulations</div>
+  <div class="pub-authors listing-authors">David S Bullock, <strong>Taro Mieno</strong>, and Jaeseok Hwang</div>
+  <div class="pub-venue"><em class="listing-journal">Precision Agriculture</em>, <span class="listing-year">2020</span></div>
+  <div class="pub-links">
+    <a href="https://link.springer.com/article/10.1007/s11119-019-09706-1"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    
+  </div>
+</li>
 
-<tr data-index="4">
-<td>
-<span class="listing-year">2023</span>
-</td>
-<td>
-<span class="listing-title_with_link">Assessing performance of empirical models for forecasting crop responses to variable fertilizer rates using on-farm precision experimentation (<a href="https://link.springer.com/article/10.1007/s11119-022-09968-2">Paper</a>)</span>
-</td>
-<td>
-<span class="listing-journal">Precision Agriculture</span>
-</td>
-
-</tr>
-
-<tr data-index="5">
-<td>
-<span class="listing-year">2023</span>
-</td>
-<td>
-<span class="listing-title_with_link">Predicting site-specific economic optimal nitrogen rate using machine learning methods and on-farm precision experimentation (<a href="https://link.springer.com/article/10.1007/s11119-023-10018-8">Paper</a>)</span>
-</td>
-<td>
-<span class="listing-journal">Precision Agriculture</span>
-</td>
-
-</tr>
-
-<tr data-index="6">
-<td>
-<span class="listing-year">2023</span>
-</td>
-<td>
-<span class="listing-title_with_link">Toward an effective approach for on-farm experimentation: lessons learned from a case study of fertilizer application optimization in Japan (<a href="https://link.springer.com/article/10.1007/s11119-023-10029-5">Paper</a>)</span>
-</td>
-<td>
-<span class="listing-journal">Precision Agriculture</span>
-</td>
-
-</tr>
-
-<tr data-index="7">
-<td>
-<span class="listing-year">2023</span>
-</td>
-<td>
-<span class="listing-title_with_link">The economic performances of different trial designs in on-farm precision experimentation: a Monte Carlo evaluation (<a href="https://link.springer.com/article/10.1007/s11119-023-10050-8">Paper</a>, <a href="https://github.com/tmieno2/Econ_Trial_Design_PA">GitHub Repository</a>)</span>
-</td>
-<td>
-<span class="listing-journal">Precision Agriculture</span>
-</td>
-
-</tr>
-
-<tr data-index="8">
-<td>
-<span class="listing-year">2022</span>
-</td>
-<td>
-<span class="listing-title_with_link">Causal forest approach for site-specific input management via on-farm precision experimentation (<a href="https://www.sciencedirect.com/science/article/pii/S0168169922004811">Paper</a>, <a href="https://github.com/tmieno2/CF_for_VRA">GitHub Repository</a>)</span>
-</td>
-<td>
-<span class="listing-journal">Computers and Electronics in Agriculture</span>
-</td>
-
-</tr>
-
-<tr data-index="9">
-<td>
-<span class="listing-year">2021</span>
-</td>
-<td>
-<span class="listing-title_with_link">Understanding differences between static and dynamic nitrogen fertilizer tools using simulation modeling (<a href="https://www.sciencedirect.com/science/article/pii/S0308521X21002286">Paper</a>)</span>
-</td>
-<td>
-<span class="listing-journal">Agricultural Systems</span>
-</td>
-
-</tr>
-
-<tr data-index="10">
-<td>
-<span class="listing-year">2021</span>
-</td>
-<td>
-<span class="listing-title_with_link">An economic evaluation of site-specific input application Rx maps: evaluation framework and case study (<a href="https://link.springer.com/article/10.1007/s11119-021-09785-z">Paper</a>)</span>
-</td>
-<td>
-<span class="listing-journal">Precision Agriculture</span>
-</td>
-
-</tr>
-
-<tr data-index="11">
-<td>
-<span class="listing-year">2020</span>
-</td>
-<td>
-<span class="listing-title_with_link">The value of conducting on-farm field trials using precision agriculture technology: a theory and simulations (<a href="https://link.springer.com/article/10.1007/s11119-019-09706-1">Paper</a>)</span>
-</td>
-<td>
-<span class="listing-journal">Precision Agriculture</span>
-</td>
-
-</tr>
-
-</tbody>
-</table>
+</ol>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 

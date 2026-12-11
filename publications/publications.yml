@@ -1,201 +1,240 @@
-- title_with_link: "Satellite‐based monitoring of irrigation water use: Assessing measurement
-  errors and their implications for agricultural water management policy ([Paper](https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2020WR028378))"
-  year: 2020
-  journal: Water Resources Research
-
-- title_with_link: "How many people should be in the urban forest? A comparison of
-  trail preferences of Vienna and Sapporo forest visitor segments ([Paper](https://www.sciencedirect.com/science/article/pii/S1618866710000038))"
-  year: 2010
-  journal: Urban Forestry & Urban Greening
-
-- title_with_link: "Which livestock production claims matter most to consumers? ([Paper](https://link.springer.com/article/10.1007/s10460-017-9777-9))"
-  year: 2017
-  journal: Agriculture and Human Values
-
-- title_with_link: "Input use under crop insurance: The role of actual production history
-  ([Paper](https://onlinelibrary.wiley.com/doi/abs/10.1093/ajae/aay040))"
-  year: 2018
-  journal: American Journal of Agricultural Economics
-
-- title_with_link: "Price elasticity of groundwater demand: attenuation and amplification
-  bias due to incomplete information ([Paper](https://onlinelibrary.wiley.com/doi/abs/10.1093/ajae/aaw089))"
-  year: 2017
-  journal: American Journal of Agricultural Economics
-
-- title_with_link: "Residential Demand for Water in the Chicago Metropolitan Area1
-  ([Paper](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1752-1688.2011.00536.x))"
-  year: 2011
-  journal: JAWRA Journal of the American Water Resources Association
-
-- title_with_link: "The value of conducting on-farm field trials using precision agriculture
-  technology: a theory and simulations ([Paper](https://link.springer.com/article/10.1007/s11119-019-09706-1))"
-  year: 2020
-  journal: Precision Agriculture
-
-- title_with_link: "Wildlife viewing: The impact of money-back guarantees ([Paper](https://www.sciencedirect.com/science/article/pii/S0261517718301213))"
-  year: 2019
-  journal: Tourism Management
-
-- title_with_link: "What determines the success and failure of environmental crowdfunding?
-  ([Paper](https://link.springer.com/article/10.1007/s13280-021-01522-0))"
-  year: 2021
-  journal: Ambio
-
-- title_with_link: "The effect of soil-moisture uncertainty on irrigation water use
-  and farm profits ([Paper](https://www.sciencedirect.com/science/article/pii/S0309170821001378))"
-  year: 2021
-  journal: Advances in Water Resources
-
-- title_with_link: "Gender, environmental issues and policy: An examination of the
-  views of male and female economists ([Paper](https://www.sciencedirect.com/science/article/pii/S0921800919318981))"
-  year: 2021
-  journal: Ecological Economics
-
-- title_with_link: "Assessing performance of empirical models for forecasting crop
-  responses to variable fertilizer rates using on-farm precision experimentation ([Paper](https://link.springer.com/article/10.1007/s11119-022-09968-2))"
-  year: 2023
-  journal: Precision Agriculture
-
-- title_with_link: "Effects of instantaneous groundwater availability on irrigated
-  agriculture and implications for aquifer management ([Paper](https://www.sciencedirect.com/science/article/pii/S0928765518303816))"
-  year: 2020
-  journal: Resource and Energy Economics
-
-- title_with_link: "The impact of land cover on groundwater recharge in the High Plains:
-  An application to the Conservation Reserve Program ([Paper](https://www.sciencedirect.com/science/article/pii/S0048969719338215))"
-  year: 2019
-  journal: Science of the Total Environment
-
-- title_with_link: "Aquifer depletion exacerbates agricultural drought losses in the
-  US High Plains ([Paper](https://www.nature.com/articles/s44221-023-00173-7), [GitHub
-  Repository](https://github.com/tmieno2/Drought-Production-Risk-Aquifer))"
-  year: 2024
-  journal: Nature Water
-
-- title_with_link: "Heterogeneous preferences for social trail use in the urban forest:
-  A latent class model ([Paper](https://www.sciencedirect.com/science/article/pii/S1618866715300212))"
-  year: 2016
-  journal: Urban Forestry & Urban Greening
-
-- title_with_link: "Predicting site-specific economic optimal nitrogen rate using machine
-  learning methods and on-farm precision experimentation ([Paper](https://link.springer.com/article/10.1007/s11119-023-10018-8))"
-  year: 2023
-  journal: Precision Agriculture
-
-- title_with_link: "Understanding differences between static and dynamic nitrogen fertilizer
-  tools using simulation modeling ([Paper](https://www.sciencedirect.com/science/article/pii/S0308521X21002286))"
-  year: 2021
-  journal: Agricultural Systems
-
-- title_with_link: "Hydrologic‐economic trade‐offs in groundwater allocation policy
-  design ([Paper](https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2020WR027941))"
-  year: 2021
-  journal: Water Resources Research
-
-- title_with_link: "Can machine learning models provide accurate fertilizer recommendations?
-  ([Paper](https://link.springer.com/article/10.1007/s11119-024-10136-x))"
-  year: 2024
-  journal: Precision Agriculture
-
-- title_with_link: "Causal forest approach for site-specific input management via on-farm
-  precision experimentation ([Paper](https://www.sciencedirect.com/science/article/pii/S0168169922004811),
-  [GitHub Repository](https://github.com/tmieno2/CF_for_VRA))"
-  year: 2022
-  journal: Computers and Electronics in Agriculture
-
-- title_with_link: "Toward an effective approach for on-farm experimentation: lessons
-  learned from a case study of fertilizer application optimization in Japan ([Paper](https://link.springer.com/article/10.1007/s11119-023-10029-5))"
-  year: 2023
-  journal: Precision Agriculture
-
-- title_with_link: "The economic performances of different trial designs in on-farm
-  precision experimentation: a Monte Carlo evaluation ([Paper](https://link.springer.com/article/10.1007/s11119-023-10050-8),
-  [GitHub Repository](https://github.com/tmieno2/Econ_Trial_Design_PA))"
-  year: 2023
-  journal: Precision Agriculture
-
-- title_with_link: "Simulated dataset of corn response to nitrogen over thousands of
-  fields and multiple   years in Illinois ([Paper](https://www.sciencedirect.com/science/article/pii/S2352340921010283))"
-  year: 2022
-  journal: Data in Brief
-
-- title_with_link: "An economic evaluation of site-specific input application Rx maps:
-  evaluation framework and case study ([Paper](https://link.springer.com/article/10.1007/s11119-021-09785-z))"
-  year: 2021
-  journal: Precision Agriculture
-
-- title_with_link: "Banning wildlife trade can boost the unregulated trade of threatened
-  species ([Paper](https://conbio.onlinelibrary.wiley.com/doi/abs/10.1111/conl.13077))"
+# Generated by R/build-pub-listings.R from cv-web/data/publications.bib.
+# Do not edit by hand: edit the bib file instead.
+- title: Banning wildlife trade can boost the unregulated trade of threatened species
+  authors: Takahiro Kubo, Taro Mieno, Shinya Uryu, Saeko Terada, and Diogo Veríssimo
   year: 2025
   journal: Conservation Letters
-
-- title_with_link: "The gendered impacts of index-insurance on food-consumption: Evidence
-  from southern Ethiopia ([Paper](https://www.sciencedirect.com/science/article/pii/S240588072300016X))"
-  year: 2023
-  journal: Climate Services
-
-- title_with_link: "The potential for moral hazard behavior in irrigation decisions
-  under crop insurance ([Paper](https://onlinelibrary.wiley.com/doi/abs/10.1111/agec.12676))"
-  year: 2022
-  journal: Agricultural Economics
-
-- title_with_link: "The importance of well yield in groundwater demand specifications
-  ([Paper](https://le.uwpress.org/content/97/3/672.short))"
-  year: 2021
-  journal: Land Economics
-
-- title_with_link: "Leveraging digital agriculture for on-farm testing of technologies
-  ([Paper](https://www.frontiersin.org/  journals/agronomy/articles/10.3389/fagro.2024.1234232/full))"
-  year: 2024
-  journal: Frontiers in Agronomy
-
-- title_with_link: "The impact of policy design on willingness to pay for ecosystem
-  services from prairie strips ([Paper](https://onlinelibrary.wiley.com/doi/abs/10.1002/jaa2.33))"
-  year: 2022
-  journal: Journal of the Agricultural and Applied Economics Association
-
-- title_with_link: "Bias in economic evaluation of variable rate application based
-  on geographically weighted regression models with misspecified functional form ([Paper](https://onlinelibrary.wiley.com/doi/abs/10.1002/jaa2.102),
-  [GitHub Repository](https://github.com/tmieno2/GWR_value))"
-  year: 2024
-  journal: Journal of the Agricultural and Applied Economics Association
-
-- title_with_link: "Gold in them Tha-R hills: A review of R packages for exploratory
-  data analysis ([Paper](https://ageconsearch.umn.edu/record/303913/))"
-  year: 2020
-  journal: Applied Economics Teaching Resources (AETR)
-
-- title_with_link: "Quadratic-plateau geographically weighted regression model for
-  estimating site-specific economically optimal input rates ([Paper](https://www.sciencedirect.com/science/article/pii/S0168169925007616))"
-  year: 2025
-  journal: Computers and Electronics in Agriculture
-
-- title_with_link: "The role of search frictions and trading ratios in tradable permit
-  markets ([Paper](https://link.springer.com/article/10.1007/s10640-022-00664-3))"
-  year: 2022
-  journal: Environmental and Resource Economics
-
-- title_with_link: "Providing quality recreation experiences in Japan ([Paper](http://www.accessecon.com/pubs/EB/2008/Volume17/EB-08Q20005A.pdf))"
-  year: 2008
-  journal: Economics Bulletin
-
-- title_with_link: "Combining two sources of on‐farm experimentation data to predict
-  optimal site‐specific nitrogen rates ([Paper](https://acsess.onlinelibrary.wiley.com/doi/abs/10.1002/agj2.70226))"
+  paper_url: https://conbio.onlinelibrary.wiley.com/doi/abs/10.1111/conl.13077
+- title: Combining two sources of on‐farm experimentation data to predict optimal
+    site‐specific nitrogen rates
+  authors: G Cole Patterson, B Wade Brorsen, Davood Poursina, Taro Mieno, Brittani
+    K Edge, and Emerson D Nafziger
   year: 2025
   journal: Agronomy Journal
-
-- title_with_link: "Site-specific drivers of sensor-based nitrogen management in on-farm
-  corn and wheat experiments ([Paper](https://www.frontiersin.org/  journals/agronomy/articles/10.3389/fagro.2025.1651522/abstract))"
-  year: 2025
-  journal: Frontiers in Agronomy
-
-- title_with_link: "Measuring the estimation bias of yield response to N using combined
-  on‐farm experiment data ([Paper](https://onlinelibrary.wiley.com/doi/abs/10.1002/jaa2.70015))"
+  paper_url: https://acsess.onlinelibrary.wiley.com/doi/abs/10.1002/agj2.70226
+- title: Measuring the estimation bias of yield response to N using combined on‐farm
+    experiment data
+  authors: Qianqian Du, Taro Mieno, and David S Bullock
   year: 2025
   journal: Journal of the Agricultural and Applied Economics Association
-
-- title_with_link: "Optimizing precision conservation with on-farm precision experiment
-  data: The role of crop insurance and spatially variable profit ([Paper](https://www.sciencedirect.com/science/article/pii/S0048969725009519))"
+  paper_url: https://onlinelibrary.wiley.com/doi/abs/10.1002/jaa2.70015
+- title: 'Optimizing precision conservation with on-farm precision experiment data:
+    The role of crop insurance and spatially variable profit'
+  authors: Badri Khanal, Taro Mieno, Karina Schoengold, and David S Bullock
   year: 2025
-  journal: Science of The Total Environment
+  journal: Science of the Total Environment
+  paper_url: https://www.sciencedirect.com/science/article/pii/S0048969725009519
+- title: Quadratic-plateau geographically weighted regression model for estimating
+    site-specific economically optimal input rates
+  authors: Chishan Zhang, Xiaofei Li, Taro Mieno, Chunyuan Diao, and David S Bullock
+  year: 2025
+  journal: Computers and Electronics in Agriculture
+  paper_url: https://www.sciencedirect.com/science/article/pii/S0168169925007616
+- title: Site-specific drivers of sensor-based nitrogen management in on-farm corn
+    and wheat experiments
+  authors: Pablo Paccioretti, Laila Puntel, Mariano Córdoba, Taro Mieno, Richard Ferguson,
+    Joe Luck, Laura Thompson, and Guillermo Balboa
+  year: 2025
+  journal: Frontiers in Agronomy
+  paper_url: https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2025.1651522/full
+- title: Aquifer depletion exacerbates agricultural drought losses in the US High
+    Plains
+  authors: Taro Mieno, Timothy Foster, Shunkei Kakimoto, and Nicholas Brozović
+  year: 2024
+  journal: Nature Water
+  paper_url: https://www.nature.com/articles/s44221-023-00173-7
+  code_url: https://github.com/tmieno2/Drought-Production-Risk-Aquifer
+- title: Bias in economic evaluation of variable rate application based on geographically
+    weighted regression models with misspecified functional form
+  authors: Taro Mieno, Xiaofei Li, and David S Bullock
+  year: 2024
+  journal: Journal of the Agricultural and Applied Economics Association
+  paper_url: https://onlinelibrary.wiley.com/doi/abs/10.1002/jaa2.102
+  code_url: https://github.com/tmieno2/GWR_value
+- title: Can machine learning models provide accurate fertilizer recommendations?
+  authors: Takashi ST Tanaka, Gerard BM Heuvelink, Taro Mieno, and David S Bullock
+  year: 2024
+  journal: Precision Agriculture
+  paper_url: https://link.springer.com/article/10.1007/s11119-024-10136-x
+- title: Leveraging digital agriculture for on-farm testing of technologies
+  authors: Laila A Puntel, Laura J Thompson, and Taro Mieno
+  year: 2024
+  journal: Frontiers in Agronomy
+  paper_url: https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2024.1234232/full
+- title: Assessing performance of empirical models for forecasting crop responses
+    to variable fertilizer rates using on-farm precision experimentation
+  authors: Paul B Hegedus, Bruce D Maxwell, and Taro Mieno
+  year: 2023
+  journal: Precision Agriculture
+  paper_url: https://link.springer.com/article/10.1007/s11119-022-09968-2
+- title: Predicting site-specific economic optimal nitrogen rate using machine learning
+    methods and on-farm precision experimentation
+  authors: Alfonso De Lara, Taro Mieno, Joe D Luck, and Laila A Puntel
+  year: 2023
+  journal: Precision Agriculture
+  paper_url: https://link.springer.com/article/10.1007/s11119-023-10018-8
+- title: 'The economic performances of different trial designs in on-farm precision
+    experimentation: a Monte Carlo evaluation'
+  authors: Xiaofei Li, Taro Mieno, and David S Bullock
+  year: 2023
+  journal: Precision Agriculture
+  paper_url: https://link.springer.com/article/10.1007/s11119-023-10050-8
+  code_url: https://github.com/tmieno2/Econ_Trial_Design_PA
+- title: 'The gendered impacts of index-insurance on food-consumption: Evidence from
+    southern Ethiopia'
+  authors: Anne G Timu, Christopher R Gustafson, and Taro Mieno
+  year: 2023
+  journal: Climate Services
+  paper_url: https://www.sciencedirect.com/science/article/pii/S240588072300016X
+- title: 'Toward an effective approach for on-farm experimentation: lessons learned
+    from a case study of fertilizer application optimization in Japan'
+  authors: Takashi ST Tanaka, Taro Mieno, Ryoya Tanabe, Tsutomu Matsui, and David
+    S Bullock
+  year: 2023
+  journal: Precision Agriculture
+  paper_url: https://link.springer.com/article/10.1007/s11119-023-10029-5
+- title: Causal forest approach for site-specific input management via on-farm precision
+    experimentation
+  authors: Shunkei Kakimoto, Taro Mieno, Takashi ST Tanaka, and David S Bullock
+  year: 2022
+  journal: Computers and Electronics in Agriculture
+  paper_url: https://www.sciencedirect.com/science/article/pii/S0168169922004811
+  code_url: https://github.com/tmieno2/CF_for_VRA
+- title: Simulated dataset of corn response to nitrogen over thousands of fields and
+    multiple years in Illinois
+  authors: German Mandrini, Sotirios V Archontoulis, Cameron M Pittelkow, Taro Mieno,
+    and Nicolas F Martin
+  year: 2022
+  journal: Data in Brief
+  paper_url: https://www.sciencedirect.com/science/article/pii/S2352340921010283
+- title: The impact of policy design on willingness to pay for ecosystem services
+    from prairie strips
+  authors: Badri Khanal, Karina Schoengold, Taro Mieno, and Lisa Schulte Moore
+  year: 2022
+  journal: Journal of the Agricultural and Applied Economics Association
+  paper_url: https://onlinelibrary.wiley.com/doi/abs/10.1002/jaa2.33
+- title: The potential for moral hazard behavior in irrigation decisions under crop
+    insurance
+  authors: Paloch Suchato, Taro Mieno, Karina Schoengold, and Timothy Foster
+  year: 2022
+  journal: Agricultural Economics
+  paper_url: https://onlinelibrary.wiley.com/doi/abs/10.1111/agec.12676
+- title: The role of search frictions and trading ratios in tradable permit markets
+  authors: Mani Rouhi Rad, Taro Mieno, and Nicholas Brozović
+  year: 2022
+  journal: Environmental and Resource Economics
+  paper_url: https://link.springer.com/article/10.1007/s10640-022-00664-3
+- title: 'An economic evaluation of site-specific input application Rx maps: evaluation
+    framework and case study'
+  authors: Grant Gardner, Taro Mieno, and David S Bullock
+  year: 2021
+  journal: Precision Agriculture
+  paper_url: https://link.springer.com/article/10.1007/s11119-021-09785-z
+- title: 'Gender, environmental issues and policy: An examination of the views of
+    male and female economists'
+  authors: Ann Mari May, Mary G McGarvey, Christopher R Gustafson, and Taro Mieno
+  year: 2021
+  journal: Ecological Economics
+  paper_url: https://www.sciencedirect.com/science/article/pii/S0921800919318981
+- title: Hydrologic‐economic trade‐offs in groundwater allocation policy design
+  authors: Richael Young, Timothy Foster, Taro Mieno, Albert Valocchi, and Nicholas
+    Brozović
+  year: 2021
+  journal: Water Resources Research
+  paper_url: https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2020WR027941
+- title: The effect of soil-moisture uncertainty on irrigation water use and farm
+    profits
+  authors: TD Kelly, Timothy Foster, David M Schultz, and Taro Mieno
+  year: 2021
+  journal: Advances in Water Resources
+  paper_url: https://www.sciencedirect.com/science/article/pii/S0309170821001378
+- title: The importance of well yield in groundwater demand specifications
+  authors: Taro Mieno, Mani Rouhi Rad, Jordan F Suter, and R Aaron Hrozencik
+  year: 2021
+  journal: Land Economics
+  paper_url: https://le.uwpress.org/content/97/3/672.short
+- title: Understanding differences between static and dynamic nitrogen fertilizer
+    tools using simulation modeling
+  authors: German Mandrini, Cameron M Pittelkow, Sotirios V Archontoulis, Taro Mieno,
+    and Nicolas F Martin
+  year: 2021
+  journal: Agricultural Systems
+  paper_url: https://www.sciencedirect.com/science/article/pii/S0308521X21002286
+- title: What determines the success and failure of environmental crowdfunding?
+  authors: Takahiro Kubo, Diogo Veríssimo, Shinya Uryu, Taro Mieno, and Douglas MacMillan
+  year: 2021
+  journal: Ambio
+  paper_url: https://link.springer.com/article/10.1007/s13280-021-01522-0
+- title: Effects of instantaneous groundwater availability on irrigated agriculture
+    and implications for aquifer management
+  authors: Mani Rouhi Rad, Nicholas Brozović, Timothy Foster, and Taro Mieno
+  year: 2020
+  journal: Resource and Energy Economics
+  paper_url: https://www.sciencedirect.com/science/article/pii/S0928765518303816
+- title: 'Gold in them Tha-R hills: A review of R packages for exploratory data analysis'
+  authors: Kota Minegishi and Taro Mieno
+  year: 2020
+  journal: Applied Economics Teaching Resources (AETR)
+  paper_url: https://ageconsearch.umn.edu/record/303913/
+- title: 'Satellite‐based monitoring of irrigation water use: Assessing measurement
+    errors and their implications for agricultural water management policy'
+  authors: Timothy Foster, Taro Mieno, and N Brozović
+  year: 2020
+  journal: Water Resources Research
+  paper_url: https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2020WR028378
+- title: 'The value of conducting on-farm field trials using precision agriculture
+    technology: a theory and simulations'
+  authors: David S Bullock, Taro Mieno, and Jaeseok Hwang
+  year: 2020
+  journal: Precision Agriculture
+  paper_url: https://link.springer.com/article/10.1007/s11119-019-09706-1
+- title: 'The impact of land cover on groundwater recharge in the High Plains: An
+    application to the Conservation Reserve Program'
+  authors: Dylan Riley, Taro Mieno, Karina Schoengold, and Nicholas Brozović
+  year: 2019
+  journal: Science of the Total Environment
+  paper_url: https://www.sciencedirect.com/science/article/pii/S0048969719338215
+- title: 'Wildlife viewing: The impact of money-back guarantees'
+  authors: Takahiro Kubo, Taro Mieno, and Koichi Kuriyama
+  year: 2019
+  journal: Tourism Management
+  paper_url: https://www.sciencedirect.com/science/article/pii/S0261517718301213
+- title: 'Input use under crop insurance: the role of actual production history'
+  authors: Taro Mieno, Cory G Walters, and Lilyan E Fulginiti
+  year: 2018
+  journal: American Journal of Agricultural Economics
+  paper_url: https://academic.oup.com/ajae/article/100/5/1469/5045605
+- title: 'Price elasticity of groundwater demand: attenuation and amplification bias
+    due to incomplete information'
+  authors: Taro Mieno and Nicholas Brozović
+  year: 2017
+  journal: American Journal of Agricultural Economics
+  paper_url: https://academic.oup.com/ajae/article-abstract/99/2/401/2755005
+- title: Which livestock production claims matter most to consumers?
+  authors: Brenna Ellison, Kathleen Brooks, and Taro Mieno
+  year: 2017
+  journal: Agriculture and Human Values
+  paper_url: https://link.springer.com/article/10.1007/s10460-017-9777-9
+- title: 'Heterogeneous preferences for social trail use in the urban forest: A latent
+    class model'
+  authors: Taro Mieno, Yasushi Shoji, Tetsuya Aikoh, Arne Arnberger, and Renate Eder
+  year: 2016
+  journal: Urban Forestry & Urban Greening
+  paper_url: https://www.sciencedirect.com/science/article/pii/S1618866715300212
+- title: Residential Demand for Water in the Chicago Metropolitan Area
+  authors: Taro Mieno and John B Braden
+  year: 2011
+  journal: JAWRA Journal of the American Water Resources Association
+  paper_url: https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1752-1688.2011.00536.x
+- title: How many people should be in the urban forest? A comparison of trail preferences
+    of Vienna and Sapporo forest visitor segments
+  authors: Arne Arnberger, Tetsuya Aikoh, Renate Eder, Yasushi Shoji, and Taro Mieno
+  year: 2010
+  journal: Urban Forestry & Urban Greening
+  paper_url: https://www.sciencedirect.com/science/article/pii/S1618866710000038
+- title: Providing quality recreation experiences in Japan
+  authors: Yasushi Shoji, Yohei Mitani, Taro Mieno, and Koichi Kuriyama
+  year: 2008
+  journal: Economics Bulletin
+  paper_url: http://www.accessecon.com/pubs/EB/2008/Volume17/EB-08Q20005A.pdf
 

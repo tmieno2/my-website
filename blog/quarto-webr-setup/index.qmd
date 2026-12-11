@@ -1,7 +1,8 @@
 ---
 title: "A Minimal Introduction to Using External Datasets with `webr` in Quarto-generated Outputs"
 description: "This blog post provides a step-by-step guide on how to set up an R data package on R-universe to use external datasets for the `webr` sessions in documents created by Quarto."
-date: last-modified
+date: 2024-09-06
+date-modified: last-modified
 image: title-image.png
 format:
   html:

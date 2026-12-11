@@ -1,72 +1,164 @@
 [
   {
     "category": "Extension Reports",
-    "item": "[On-farm Research Results (2015-2023)](https://cropwatch.unl.edu/farmresearch/farm-research-result-publications)",
+    "item": "[On-farm Research Results](https://cropwatch.unl.edu/farmresearch/farm-research-result-publications)",
+    "year": "2015",
+    "media": ""
+  },
+  {
+    "category": "Extension Reports",
+    "item": "[On-farm Research Results](https://cropwatch.unl.edu/farmresearch/farm-research-result-publications)",
+    "year": "2016",
+    "media": ""
+  },
+  {
+    "category": "Extension Reports",
+    "item": "[On-farm Research Results](https://cropwatch.unl.edu/farmresearch/farm-research-result-publications)",
+    "year": "2017",
+    "media": ""
+  },
+  {
+    "category": "Extension Reports",
+    "item": "[On-farm Research Results](https://cropwatch.unl.edu/farmresearch/farm-research-result-publications)",
+    "year": "2018",
+    "media": ""
+  },
+  {
+    "category": "Extension Reports",
+    "item": "[On-farm Research Results](https://cropwatch.unl.edu/farmresearch/farm-research-result-publications)",
+    "year": "2019",
+    "media": ""
+  },
+  {
+    "category": "Extension Reports",
+    "item": "[On-farm Research Results](https://cropwatch.unl.edu/farmresearch/farm-research-result-publications)",
+    "year": "2020",
+    "media": ""
+  },
+  {
+    "category": "Extension Reports",
+    "item": "[On-farm Research Results](https://cropwatch.unl.edu/farmresearch/farm-research-result-publications)",
+    "year": "2021",
+    "media": ""
+  },
+  {
+    "category": "Extension Reports",
+    "item": "[On-farm Research Results](https://cropwatch.unl.edu/farmresearch/farm-research-result-publications)",
+    "year": "2022",
+    "media": ""
+  },
+  {
+    "category": "Extension Reports",
+    "item": "[On-farm Research Results](https://cropwatch.unl.edu/farmresearch/farm-research-result-publications)",
+    "year": "2023",
+    "media": ""
+  },
+  {
+    "category": "Online Lecture Notes",
+    "item": "[Data Science with R for Environmental, Agricultural, and Social Scientists](https://github.com/tmieno2/Data-Science-with-R-Quarto?tab=readme-ov-file)",
+    "year": "2023",
     "media": ""
   },
   {
     "category": "Books",
     "item": "[R as GIS for Economists: 1st edition (2019)](https://tmieno2.github.io/R-as-GIS-for-Economists/)",
+    "year": "2019",
     "media": ""
   },
   {
     "category": "Books",
-    "item": "[R as GIS for Economists: 2nd edition (2024)](https://tmieno2.github.io/R-as-GIS-for-Economists-Quarto/)",
+    "item": "[R as GIS for Economists: 2nd edition](https://tmieno2.github.io/R-as-GIS-for-Economists-Quarto/)",
+    "year": "2024",
     "media": ""
   },
   {
     "category": "Books",
     "item": "[Introduction to Machine Learning for Economists](https://tmieno2.github.io/ML-Economist/)",
+    "year": "2021",
     "media": ""
   },
   {
     "category": "Books",
     "item": "[Reproducible Research with R](https://tmieno2.github.io/WritingJournalArticleRmarkdown/)",
+    "year": "2022",
     "media": ""
   },
   {
     "category": "Software",
-    "item": "Mieno, T. and Edge, B. [ofpetrial: Design on-Farm Precision Field Agronomic Trials](https://difm-brain.github.io/ofpetrial/), R package version 0.1.1",
+    "item": "[ofpetrial: Design on-Farm Precision Field Agronomic Trials](https://difm-brain.github.io/ofpetrial/), R package version 0.1.1",
+    "year": "2023",
+    "media": ""
+  },
+  {
+    "category": "Software",
+    "item": "[r.spatial.workshop.datasets](https://github.com/tmieno2/r.spatial.workshop.datasets)",
+    "year": "2024",
     "media": ""
   },
   {
     "category": "Blog Posts",
-    "item": "[Sneak peek - groundwater policy research in progress](https://waterforfood.nebraska.edu/news-and-events/news/2023/11/sneak-peek---groundwater-policy-research-in-progress)",
+    "item": "[Testing micro-credential courses to offer new opportunities for learners and instructors](https://waterforfood.nebraska.edu/news-and-events/news/2024/11/testing-micro-credential-courses-to-offer-new-opportunities-for-learners-and-instructors)",
+    "year": "2024",
     "media": "DWFI blog"
   },
   {
     "category": "Blog Posts",
+    "item": "[Do Wellhead Protection Areas Improve Groundwater Quality? Evidence from Nebraska](https://waterforfood.nebraska.edu/news-and-events/news/2025/10/do-wellhead-protection-areas-improve-groundwater-quality)",
+    "year": "2025",
+    "media": "DWFI blog"
+  },
+  {
+    "category": "Blog Posts",
+    "item": "[Sneak peek - groundwater policy research in progress](https://waterforfood.nebraska.edu/news-and-events/news/2023/11/sneak-peek---groundwater-policy-research-in-progress)",
+    "year": "2023",
+    "media": "DWFI blog"
+  },
+  {
+    "category": "Blog Posts",
+    "item": "[Water Holding Capacity of Soil and Resilience to Drought](https://agecon.unl.edu/water-holding-capacity-soil-and-resilience-drought/)",
+    "year": "2025",
+    "media": "Cornhusker Economics"
+  },
+  {
+    "category": "Blog Posts",
     "item": "[The Impact of Policy Design on Willingness to Pay For Ecosystem Services from Prairie Strips](https://agecon.unl.edu/impact-policy-design-willingness-pay-ecosystem-services-prairie-strips)",
+    "year": "2022",
     "media": "Cornhusker Economics"
   },
   {
     "category": "Blog Posts",
     "item": "[The Value of Soil Sampling and Sampling Density: Conceptual Framework (Part 1)](https://agecon.unl.edu/cornhusker-economics/2020/value-soil-sampling-and-sampling-density-conceptual-framework-part-1)",
+    "year": "2020",
     "media": "Cornhusker Economics"
   },
   {
     "category": "Blog Posts",
     "item": "The Impact of Different Data Processing Methods on Site-specific Management Recommendation",
+    "year": "2019",
     "media": "Cornhusker Economics"
   },
   {
     "category": "Blog Posts",
     "item": "[Economics of Experimental Design: Finding the Optimal Design of a Whole Field Randomized Experiment](https://agecon.unl.edu/cornhusker-economics/2018/experimental-design-economics)",
+    "year": "2018",
     "media": "Cornhusker Economics"
   },
   {
     "category": "Blog Posts",
     "item": "[The Economic Evaluation of Input Use Prescription Maps: Are You Paying to Make Less Profit?](https://cropwatch.unl.edu/2019/economic-evaluation-input-use-prescription-maps-are-you-paying-make-less-profit)",
+    "year": "2019",
     "media": "Cornhusker Economics"
   },
   {
     "category": "Blog Posts",
     "item": "[Getting to Know Your Yield Response Better through Whole-field Randomized Experiments](https://agecon.unl.edu/cornhusker-economics/2017/yield-response-whole-field-randomized-experiments)",
+    "year": "2017",
     "media": "Cornhusker Economics"
   },
   {
     "category": "Blog Posts",
     "item": "[Precision agriculture adoption and profitability](https://agecon.unl.edu/cornhusker-economics/2017/precision-agriculture-adoption-profitability)",
+    "year": "2017",
     "media": "Cornhusker Economics"
   }
 ]

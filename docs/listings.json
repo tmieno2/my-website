@@ -8,16 +8,8 @@
     "items": []
   },
   {
-    "listing": "/projects/water-economics/index.html",
+    "listing": "/projects/precision-ag/index.html",
     "items": []
-  },
-  {
-    "listing": "/projects/index.html",
-    "items": [
-      "/projects/biochar/index.html",
-      "/projects/precision-ag/index.html",
-      "/projects/water-economics/index.html"
-    ]
   },
   {
     "listing": "/blog/index.html",
@@ -28,17 +20,21 @@
   {
     "listing": "/about/index.html",
     "items": [
-      "/projects/biochar/index.html",
       "/projects/precision-ag/index.html",
-      "/projects/water-economics/index.html"
+      "/projects/water-economics/index.html",
+      "/projects/biochar/index.html"
     ]
   },
   {
-    "listing": "/projects/precision-ag/index.html",
-    "items": []
+    "listing": "/projects/index.html",
+    "items": [
+      "/projects/precision-ag/index.html",
+      "/projects/water-economics/index.html",
+      "/projects/biochar/index.html"
+    ]
   },
   {
-    "listing": "/publications.html",
+    "listing": "/projects/water-economics/index.html",
     "items": []
   },
   {

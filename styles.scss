@@ -31,3 +31,31 @@ $font-size-root: 17px;
 // how to use web fonts
 // https: //gist.github.com/jthomasmock/3f5d0e012a37c01eaa7bcda173f65a28
 
+
+/*-- scss:rules --*/
+
+// Publication lists (_templates/pub-list.ejs)
+.pub-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.pub-item {
+  margin-bottom: 1.4rem;
+}
+
+.pub-title {
+  font-weight: 600;
+}
+
+.pub-authors,
+.pub-venue {
+  font-size: 0.9em;
+  color: $text-muted;
+}
+
+.pub-links a {
+  font-size: 0.85em;
+  margin-right: 1rem;
+  text-decoration: none;
+}

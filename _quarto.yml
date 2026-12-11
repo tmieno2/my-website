@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  # rebuilds the publication lists from cv-web/data/publications.bib
+  pre-render: R/build-pub-listings.R
   render:
     - "*.qmd"
     - "!cv-web/make_pub_list.qmd"

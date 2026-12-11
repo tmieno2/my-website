@@ -3,3 +3,7 @@
 _site/*
 .DS_Store
 .Rproj.user
+.Rhistory
+*.quarto_ipynb
+cv-web/cv-tm_files/
+cv-web/data/publications-restriceted.bib

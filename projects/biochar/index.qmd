@@ -1,21 +1,7 @@
 ---
 title: Biochar and Drought Resilience in Agricultural Production
-path: 
 image: biochar.jpg
-# description: >
-#     This project builds cyber-infrastructure to design and conduct on-farm randomized agricultural input trials, analyze the data, and create actionable input management reports.
-# listing:
-#   - id: precision-ag-research
-#     contents: publications.yml
-#     page-size: 20
-#     sort: 'year desc'
-#     type: table
-#     categories: false
-#     fields: [year, title_with_link, journal]
-#     field-display-names:
-#       year: Year
-#       journal: Journal
-#       title_with_link: Title
+order: 3 # position in the project listings (Projects and About pages)
 ---
 
 ![image taken by Oregon Department of Forestry](biochar.jpg)

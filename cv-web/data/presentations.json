@@ -1,73 +1,99 @@
 [
   
   {
+    "conf_name": "Workshop on Applied Statistics in Agriculture & Natural Resources",
+    "year": "2026",
+    "month": "May",
+    "title": "A New Model Selection Approach Based on Local Economically Optimal Input Rate"
+  },
+  {
+    "conf_name": "International Indian Statistical Association",
+    "year": "2025",
+    "month": "June",
+    "title": "Single-orthogonalized Neural Network for Site-specific Yield Response Function Estimation"
+  },
+  {
     "conf_name": "Agricultural and Applied Economics Association (AAEA) Annual Meeting",
-    "year": "June, 2024",
+    "year": "2024",
+    "month": "June",
     "title": "Higher soil water holding capacity renders crop production more resilient to drought"
   },
   {
     "conf_name": "MOISST workshop",
-    "year": "June 2018",
+    "year": "2018",
+    "month": "June",
     "title": "Economics of Soil Moisture Sensor."
   },
   {
     "conf_name": "Association of Environmental and Resource Economists (AERE) Summer Meeting",
-    "year": "June 2017",
+    "year": "2017",
+    "month": "June",
     "title": "The impacts of water allocation limits on irrigation behavior."
   },
   {
     "conf_name": "Association of Environmental and Resource Economists (AERE) Summer Meeting",
-    "year": "June 2015",
+    "year": "2015",
+    "month": "June",
     "title": "A test of proximity as a proxy for environmental exposure in hedonic models."
   },
   {
     "conf_name": "Midwest Economic Association (MEA) Annual Meeting",
-    "year": "March 2015",
+    "year": "2015",
+    "month": "March",
     "title": "Optimal timing of irreversible land use conversion under uncertainty: an experimental approach."
   },
   {
     "conf_name": "Fifth World Congress of Environmental and Resource Economists (WCERE)",
-    "year": " June 2014",
+    "year": "2014",
+    "month": "June",
     "title": "Energy supply interruption, climate change, and water conservation."
   },
   {
     "conf_name": "Allied Social Science Associations (ASSA) Annual Meeting",
-    "year": "January 2014",
+    "year": "2014",
+    "month": "January",
     "title": "Energy load control, groundwater conservation, and climate change."
   },
   {
     "conf_name": "Heartland Environmental and Resource Economics (HERE) Workshop",
-    "year": "November 2013",
+    "year": "2013",
+    "month": "November",
     "title": "Energy load control, groundwater conservation, and climate change."
   },
   {
     "conf_name": "Association of Environmental and Resource Economists (AERE) Summer Meeting",
-    "year": "June 2012",
+    "year": "2012",
+    "month": "June",
     "title": "Unraveling deterrence effects of regulatory activities under the Clean Water Act."
   },
   {
     "conf_name": "Southern Economic Association (SEA) Annual Meeting",
-    "year": "November 2012",
+    "year": "2012",
+    "month": "November",
     "title": "Unraveling deterrence effects of regulatory activities under the Clean Water Act."
   },
   {
     "conf_name": "Agricultural and Applied Economics Association (AAEA) Annual Meeting",
-    "year": "August 2012",
+    "year": "2012",
+    "month": "August",
     "title": "Unraveling deterrence effects of regulatory activities under the Clean Water Act."
   },
   {
     "conf_name": "Heartland Environmental and Resource Economics (HERE) Workshop",
-    "year": "October 2010",
+    "year": "2010",
+    "month": "October",
     "title": "Unraveling deterrence effects of regulatory activities under the Clean Water Act."
   },
   {
     "conf_name": "European Association of Environmental and Resource Economists (EAERE) Annual Meeting",
-    "year": "June 2013",
+    "year": "2013",
+    "month": "June",
     "title": "Comprehensive examination of choice set issues in the Kuhn-Tucker model of recreation demand."
   },
   {
     "conf_name": "Universities Council on Water Resources and National Institutes for Water Resources (UCOWR/NIWR) Annual Conference",
-    "year": "July 2009",
+    "year": "2009",
+    "month": "July",
     "title": "Residential water demand analysis in the Chicago metropolitan area."
   }
 ]

@@ -1,17 +1,27 @@
 ---
 title: "Taro Mieno"
+aliases:
+  - /cv.html
 format:
   html:
     toc: true
+    embed-resources: true
   # typst: default
+params:
+  syear: 1000
+execute:
+  message: false
+  warning: false
 ---
 
 ```{r}
 #| include: false
 library(dplyr)
+library(bib2df)
 library(data.table)
 library(flextable)
 library(officer)
+library(lubridate)
 ```
 
 ::: {.columns}
@@ -31,6 +41,7 @@ Lincoln, NE 68516
 :::
 <!--end of the columns-->
 
+
 ### Professional Experience
 
 Associate Professor, University of Nebraska-Lincoln (2021 - present)\
@@ -43,7 +54,7 @@ Postdoctoral Research Associate, University of Minnesota (2014--2015)
 ### Education
 
 **Ph.D., Agricultural and Applied Economics**, University of Illinois at Urbana-Champaign (2014)\
-**M.S., Agricultural Economics**, University of Illinois at Urbana-Champaign (2009)\
+**M.S., Agricultural and Applied Economics**, University of Illinois at Urbana-Champaign (2009)\
 **B.S., Forestry**, Hokkaido University (2007)
 
 ---
@@ -63,9 +74,17 @@ Production Economics
 ```{r}
 #| output: asis
 #| echo: false
-#|
-mybib <- RefManageR::ReadBib("data/publications.bib")
-# mybib <- RefManageR::ReadBib(here::here("Website/cv-web/data/publications.bib"))
+
+mybib_data <-
+  bib2df("data/publications.bib") %>%
+  # bib2df(here::here("Website/cv-web/data/publications.bib")) %>%
+  data.table() %>%
+  #--- select the publications after the specified year ---#
+  .[YEAR >= params$syear, ]
+
+df2bib(mybib_data, file = "data/publications-restriceted.bib")
+
+mybib <- RefManageR::ReadBib("data/publications-restriceted.bib")
 
 RefManageR::BibOptions(sorting = "ydnt")
 
@@ -81,9 +100,11 @@ mybib
 #| echo: false
 other_pub_data <-
   jsonlite::fromJSON("data/other_publications.json") %>%
-  # jsonlite::fromJSON("CV/other_publications.json") %>%
+  # jsonlite::fromJSON(here::here("Website/cv-web/data/other_publications.json")) %>%
   data.table() %>%
-  .[, other_pub_txt := paste0(item, ", ", media)]
+  .[year >= params$syear, ] %>%
+  .[, other_pub_txt := paste0(item, " (", year, ")")] %>%
+  .[, other_pub_txt := ifelse(media == "", other_pub_txt, paste0(other_pub_txt, ", ", media))]
 
 categories <- unique(other_pub_data$category)
 
@@ -108,9 +129,10 @@ for (i in categories) {
 #| echo: false
 teaching_data <-
   jsonlite::fromJSON("data/teaching_experience.json") %>%
-  # jsonlite::fromJSON("CV/teaching_experience.json") %>%
+  # jsonlite::fromJSON(here::here("Website/cv-web/data/teaching_experience.json")) %>%
   data.table() %>%
-  .[, course_txt := paste0(role, ": ", course, " ", semester)]
+  .[, year := ifelse(start_year == end_year, start_year, paste0(start_year, "-", end_year))] %>%
+  .[, course_txt := paste0(role, ": ", course, " (", year, ")")]
 
 categories <- unique(teaching_data$category)
 
@@ -133,9 +155,10 @@ for (i in categories) {
 #| output: asis
 #| echo: false
 jsonlite::fromJSON("data/presentations.json") %>%
-  # jsonlite::fromJSON("CV/data/referee_journals.json") %>%
+  # jsonlite::fromJSON(here::here("Website/cv-web/data/presentations.json")) %>%
   data.table() %>%
-  .[, paste0('+ \"', title, '\" at **', conf_name, "** (", year, ")")] %>%
+  .[year >= params$syear, ] %>%
+  .[, paste0('+ \"', title, '\" at **', conf_name, "** (", month, ", ", year, ")")] %>%
   paste0(collapse = "\\\n") %>%
   cat()
 ```
@@ -149,8 +172,9 @@ jsonlite::fromJSON("data/presentations.json") %>%
 #| output: asis
 #| echo: false
 jsonlite::fromJSON("data/invited_talks.json") %>%
-  # jsonlite::fromJSON("CV/invited_talks.json") %>%
+  # jsonlite::fromJSON(here::here("Website/cv-web/data/invited_talks.json")) %>%
   data.table() %>%
+  .[year >= params$syear, ] %>%
   .[, paste0('- \"', title, '\" at **', inst, "** (", year, ")")] %>%
   paste0(collapse = "\\\n") %>%
   cat()
@@ -161,42 +185,68 @@ jsonlite::fromJSON("data/invited_talks.json") %>%
 ### External Grants
 
 ```{r}
+#| echo: false
+grant_data <-
+  jsonlite::fromJSON("data/external_grants.json") %>%
+  # jsonlite::fromJSON(here::here("Website/cv-web/data/external_grants.json")) %>%
+  data.table() %>%
+  .[end_year >= (params$syear - 1), ]
+```
+
+#### Awarded
+
+```{r}
 #| output: asis
 #| echo: false
-jsonlite::fromJSON("data/external_grants.json") %>%
-  # jsonlite::fromJSON("cv-web/data/external_grants.json") %>%
-  data.table() %>%
-  .[, paste0('- \"', title, '\", **', funder, "**, ", role, ", ", period, ", ", amount)] %>%
-  paste0(collapse = "\\\n") %>%
-  cat()
 
-total_amount <- 
-  jsonlite::fromJSON("data/external_grants.json") %>%
-  data.table() %>%
-  .[, amount := gsub("\\$","",amount) %>% gsub(",", "", .) %>% as.numeric()] %>%
-  .[, sum(amount)]
+grant_data %>%
+  .[status == "awarded", ] %>%
+  .[, paste0('- \"', title, '\", **', funder, "**, ", role, ", ", start_year, "-", end_year, ", ", amount)] %>%
+  paste0(collapse = "\\\n") %>%
+  # gsub("\\\\", "", .) %>%
+  cat()
 ```
+
+#### Under review
+
+```{r}
+#| output: asis
+#| echo: false
+
+grant_data %>%
+  .[status == "under review", ] %>%
+  .[, paste0('- \"', title, '\", **', funder, "**, ", role, ", ", start_year, "-", end_year, ", ", amount)] %>%
+  paste0(collapse = "\\\n") %>%
+  # gsub("\\\\", "", .) %>%
+  cat()
+```
+
 
 ---
 
 ### Awards and Fellowships
 
 ```{r}
+#| label: awards-fellowships
 #| output: asis
 #| echo: false
 af_data <-
   jsonlite::fromJSON("data/awards_fellowship.json") %>%
-  # jsonlite::fromJSON("CV/awards_fellowship.json") %>%
+  # jsonlite::fromJSON(here::here("Website/cv-web/data/awards_fellowship.json")) %>%
   data.table()
 
-(
-  af_list <-
+if (params$syear > 2015) {
+  af_data <-
     af_data %>%
-    .[, paste0("- **", title, "**, ", inst, " (", year, ")")] %>%
-    paste0(collapse = "\\\n") %>%
-    cat()
-)
+    .[inst != "University of Illinois at Urbana-Champaign", ] %>%
+    .[year >= params$syear, ]
+}
 
+af_data %>%
+  .[, paste0("- **", title, "**, ", inst, " (", year, ")")] %>%
+  paste0(collapse = "\\\n") %>%
+  gsub("\\\\", "", .) %>%
+  cat()
 ```
 
 ---
@@ -207,7 +257,7 @@ af_data <-
 #| include: false
 referee_service_data <-
   jsonlite::fromJSON("data/referee_services.json") %>%
-  # jsonlite::fromJSON("CV/data/referee_journals.json") %>%
+  # jsonlite::fromJSON(here::here("Website/cv-web/data/referee_services.json")) %>%
   data.table()
 ```
 
@@ -218,12 +268,13 @@ referee_service_data <-
 #| echo: false
 referee_service_data %>%
   dplyr::filter(category == "journal") %>%
+  .[, year := as.numeric(year)] %>%
+  .[year >= params$syear, ] %>%
   .[, .(year_num_list = paste0(year, "(", num, ")", collapse = ", ")), by = name] %>%
   .[, paste0("+ **", name, "**: ", year_num_list)] %>%
   paste0(collapse = "\\\n") %>%
   cat()
 ```
-
 
 **Grant/Program**
 
@@ -232,6 +283,8 @@ referee_service_data %>%
 #| echo: false
 referee_service_data %>%
   dplyr::filter(category == "grant") %>%
+  .[, year := as.numeric(year)] %>%
+  .[year >= params$syear, ] %>%
   .[, paste0("+ ", name, ": ", year)] %>%
   paste0(collapse = "\\\n") %>%
   cat()
@@ -255,21 +308,24 @@ referee_service_data %>%
 ### Professional Services
 
 ```{r}
+#| label: professional-services-data
 #| include: false
 professional_service_data <-
   jsonlite::fromJSON("data/professional_services.json") %>%
-  # jsonlite::fromJSON("CV/data/referee_journals.json") %>%
-  data.table()
+  # jsonlite::fromJSON(here::here("Website/cv-web/data/professional_services.json")) %>%
+  data.table() %>%
+  .[year_end >= params$syear, ]
 ```
 
 **Editorship**
 
 ```{r}
+#| label: editorship
 #| output: asis
 #| echo: false
 professional_service_data %>%
   dplyr::filter(category == "editor") %>%
-  .[, paste0("+ ", name, ": ", year)] %>%
+  .[, paste0("+ ", name, ": ", year_start, "-", year_end)] %>%
   paste0(collapse = "\\\n") %>%
   cat()
 ```
@@ -281,7 +337,7 @@ professional_service_data %>%
 #| echo: false
 professional_service_data %>%
   dplyr::filter(category == "unl") %>%
-  .[, paste0("+ ", name, ": ", year)] %>%
+  .[, paste0("+ ", name, ": ", year_start, "-", year_end)] %>%
   paste0(collapse = "\\\n") %>%
   cat()
 ```
@@ -294,17 +350,24 @@ professional_service_data %>%
 #| include: false
 students_service_data <-
   jsonlite::fromJSON("data/students.json") %>%
-  # jsonlite::fromJSON("CV/data/referee_journals.json") %>%
+  # jsonlite::fromJSON(here::here("Website/cv-web/data/students.json")) %>%
   data.table() %>%
   .[, type := factor(type, levels = c("Ph.D.", "MSc", "Postdoc"))] %>%
-  .[order(type, year_grad), ]
-
-num_lines <- nrow(students_service_data)
+  .[, year_util := ifelse(year_grad == "on-going", as.numeric(year(ymd(Sys.Date()))), year_grad)] %>%
+  .[year_util >= params$syear, ] %>%
+  .[order(type, -year_util), ] %>%
+  .[, year_util := NULL]
 ```
+
+#### University of Nebraska Lincoln
 
 ```{r}
 #| echo: false
-flextable::flextable(students_service_data) %>%
+students_service_data_unl <- students_service_data[inst == "UNL", ]
+   
+num_lines_unl <- nrow(students_service_data_unl)
+
+flextable::flextable(students_service_data_unl) %>%
   flextable::set_header_labels(
     values = list(
       name = "Name",
@@ -317,7 +380,7 @@ flextable::flextable(students_service_data) %>%
   ) %>%
   flextable::autofit() %>%
   hline(
-    i = 1:(num_lines - 1),
+    i = 1:(num_lines_unl - 1),
     border = fp_border(
       color = "grey",
       width = 1
@@ -327,7 +390,44 @@ flextable::flextable(students_service_data) %>%
     i = 1,
     j = 2,
     part = "header",
-    value = as_paragraph("UNL: University of Nebraska-Lincoln, UIUC: University of Illinois at Urbana-Champaign"),
-    ref_symbols = "++"
+    value = as_paragraph("UNL: University of Nebraska-Lincoln"),
+    ref_symbols = "+"
   )
 ```
+
+#### Other Institutions
+
+```{r}
+#| echo: false
+students_service_data_non_unl <- students_service_data[inst != "UNL", ]
+
+num_lines_non_unl <- nrow(students_service_data_non_unl)
+
+flextable::flextable(students_service_data_non_unl) %>%
+  flextable::set_header_labels(
+    values = list(
+      name = "Name",
+      inst = "Institution",
+      year_grad = "Year of \n Graduation",
+      role = "My role",
+      type = "Degree",
+      job = "Immediate \nPlacement"
+    )
+  ) %>%
+  flextable::autofit() %>%
+  hline(
+    i = 1:(num_lines_non_unl - 1),
+    border = fp_border(
+      color = "grey",
+      width = 1
+    )
+  ) %>%
+  footnote(
+    i = 1,
+    j = 2,
+    part = "header",
+    value = as_paragraph("UIUC: University of Illinois at Urbana-Champaign"),
+    ref_symbols = "+"
+  )
+```
+

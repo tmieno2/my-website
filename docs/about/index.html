@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.32">
+<meta name="generator" content="quarto-1.7.31">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -37,10 +37,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-e1a5c8363afafaef2c763b6775fbf3ca.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-dff32e3136e3a7789238916a6786f736.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f8ccd9d961f95a88e5c47c4ed26c7e2c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -78,10 +78,10 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title_with_link','listing-year','listing-journal',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      page: 18,
+      valueNames: ['listing-title','listing-authors','listing-journal','listing-year',{ data: ['index'] },{ data: ['categories'] }],
+      page: 25,
     pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
-      searchColumns: ["listing-title_with_link","listing-year","listing-journal"],
+      searchColumns: ["listing-title","listing-authors","listing-year","listing-journal","listing-paper_url","listing-code_url"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -168,7 +168,7 @@ window.Quarto = {
 
 <meta property="og:title" content="Taro Mieno">
 <meta property="og:description" content="Associate Professor,University of Nebraska-Lincoln">
-<meta property="og:image" content="https://tmieno2.github.io/my-website/about/headshot.jpg">
+<meta property="og:image" content="https://tmieno2.github.io/my-website/headshot.jpg">
 <meta property="og:site_name" content="Taro Mieno">
 </head>
 
@@ -244,7 +244,7 @@ window.Quarto = {
 
 <div class="quarto-about-trestles column-page">
   <div class="about-entity">
-    <img src="headshot.jpg" class="about-image
+    <img src="../headshot.jpg" class="about-image
   rounded " style="width: 14em;">
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -272,8 +272,8 @@ window.Quarto = {
   <div class="about-contents"><div id="my-icons">
 <p><strong>Work Experience</strong></p>
 <ul>
-<li>Associate Professor | University of Nebraska-Lincoln | 2020 - present</li>
-<li>Assistant Professor | University of Nebraska-Lincoln | 2015 - 2020</li>
+<li>Associate Professor | University of Nebraska-Lincoln | 2021 - present</li>
+<li>Assistant Professor | University of Nebraska-Lincoln | 2015 - 2021</li>
 </ul>
 <p><strong>Education</strong></p>
 <ul>
@@ -292,120 +292,40 @@ window.Quarto = {
 <h2 data-anchor-id="my-recent-professional-activities">My recent professional activities</h2>
 <section id="publications" class="level3">
 <h3 data-anchor-id="publications">Publications</h3>
-<div id="listing-publication" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-1">
-<div class="g-col-1" data-index="0">
-<a href="" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<div class="card-body post-contents">
-<table class="card-other-values">
+<div id="listing-publication" class="quarto-listing quarto-listing-container-custom">
+<ol class="pub-list list">
 
-<tbody><tr>
-<td>
-Title
-</td>
-<td class="title_with_link">
-Banning wildlife trade can boost the unregulated trade of threatened species (<a href="https://conbio.onlinelibrary.wiley.com/doi/abs/10.1111/conl.13077">Paper</a>)
-</td>
-</tr>
+<li class="pub-item" data-index="0">
+  <div class="pub-title listing-title">Banning wildlife trade can boost the unregulated trade of threatened species</div>
+  <div class="pub-authors listing-authors">Takahiro Kubo, <strong>Taro Mieno</strong>, Shinya Uryu, Saeko Terada, and Diogo Veríssimo</div>
+  <div class="pub-venue"><em class="listing-journal">Conservation Letters</em>, <span class="listing-year">2025</span></div>
+  <div class="pub-links">
+    <a href="https://conbio.onlinelibrary.wiley.com/doi/abs/10.1111/conl.13077"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    
+  </div>
+</li>
 
-<tr>
-<td>
-Year
-</td>
-<td class="year">
-2025
-</td>
-</tr>
+<li class="pub-item" data-index="1">
+  <div class="pub-title listing-title">Combining two sources of on‐farm experimentation data to predict optimal site‐specific nitrogen rates</div>
+  <div class="pub-authors listing-authors">G Cole Patterson, B Wade Brorsen, Davood Poursina, <strong>Taro Mieno</strong>, Brittani K Edge, and Emerson D Nafziger</div>
+  <div class="pub-venue"><em class="listing-journal">Agronomy Journal</em>, <span class="listing-year">2025</span></div>
+  <div class="pub-links">
+    <a href="https://acsess.onlinelibrary.wiley.com/doi/abs/10.1002/agj2.70226"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    
+  </div>
+</li>
 
-<tr>
-<td>
-Journal
-</td>
-<td class="journal">
-Conservation Letters
-</td>
-</tr>
+<li class="pub-item" data-index="2">
+  <div class="pub-title listing-title">Measuring the estimation bias of yield response to N using combined on‐farm experiment data</div>
+  <div class="pub-authors listing-authors">Qianqian Du, <strong>Taro Mieno</strong>, and David S Bullock</div>
+  <div class="pub-venue"><em class="listing-journal">Journal of the Agricultural and Applied Economics Association</em>, <span class="listing-year">2025</span></div>
+  <div class="pub-links">
+    <a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/jaa2.70015"><i class="bi bi-file-earmark-text"></i> Paper</a>
+    
+  </div>
+</li>
 
-</tbody></table>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1">
-<a href="" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<div class="card-body post-contents">
-<table class="card-other-values">
-
-<tbody><tr>
-<td>
-Title
-</td>
-<td class="title_with_link">
-Quadratic-plateau geographically weighted regression model for estimating site-specific economically optimal input rates (<a href="https://www.sciencedirect.com/science/article/pii/S0168169925007616">Paper</a>)
-</td>
-</tr>
-
-<tr>
-<td>
-Year
-</td>
-<td class="year">
-2025
-</td>
-</tr>
-
-<tr>
-<td>
-Journal
-</td>
-<td class="journal">
-Computers and Electronics in Agriculture
-</td>
-</tr>
-
-</tbody></table>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="2">
-<a href="" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<div class="card-body post-contents">
-<table class="card-other-values">
-
-<tbody><tr>
-<td>
-Title
-</td>
-<td class="title_with_link">
-Combining two sources of on‐farm experimentation data to predict optimal site‐specific nitrogen rates (<a href="https://acsess.onlinelibrary.wiley.com/doi/abs/10.1002/agj2.70226">Paper</a>)
-</td>
-</tr>
-
-<tr>
-<td>
-Year
-</td>
-<td class="year">
-2025
-</td>
-</tr>
-
-<tr>
-<td>
-Journal
-</td>
-<td class="journal">
-Agronomy Journal
-</td>
-</tr>
-
-</tbody></table>
-</div>
-</div></a>
-</div>
-</div>
+</ol>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 <p><a href="../publications" class="about-links subtitle">See all →</a></p>
@@ -413,29 +333,8 @@ Agronomy Journal
 <section id="projects" class="level3">
 <h3 data-anchor-id="projects">Projects</h3>
 <div id="listing-project" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-2">
-<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1723746084000" data-listing-reading-time-sort="1" data-listing-word-count-sort="143">
-<a href="../projects/biochar/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="../projects/biochar/biochar.jpg" class="thumbnail-image card-img" style="height: 100;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Biochar and Drought Resilience in Agricultural Production
-</h5>
-<div class="card-text listing-description delink">
-In many parts of U.S. agricultural production is heavily reliant on irrigation. Years of massive groundwater pumping has led to severe aquifer depletion. One of the…
-</div>
-<div class="card-attribution card-text-small start">
-<div class="listing-author">
-
-</div>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1" data-listing-file-modified-sort="1723726508000" data-listing-reading-time-sort="1" data-listing-word-count-sort="89">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1797004724437" data-listing-reading-time-sort="1" data-listing-word-count-sort="89">
 <a href="../projects/precision-ag/index.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -447,6 +346,48 @@ Data Intensive Farm Management (DIFM)
 </h5>
 <div class="card-text listing-description delink">
 This project conducts on-farm input experiments (e.g., fertilizer, seed) across the U.S. (primarily in the Midwest) and in other countries (e.g., South Africa, Argentina).…
+</div>
+<div class="card-attribution card-text-small start">
+<div class="listing-author">
+
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-listing-file-modified-sort="1797004724449" data-listing-reading-time-sort="1" data-listing-word-count-sort="69">
+<a href="../projects/water-economics/index.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../projects/water-economics/center-pivot.jpg" class="thumbnail-image card-img" style="height: 100;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Management of Groundwater for Agricultural Production
+</h5>
+<div class="card-text listing-description delink">
+The overarching goal of this project area is management of water (especially groundwater) for agricultural production. It covers wide area of topics including empirical…
+</div>
+<div class="card-attribution card-text-small start">
+<div class="listing-author">
+
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="2" data-listing-file-modified-sort="1797004724460" data-listing-reading-time-sort="1" data-listing-word-count-sort="143">
+<a href="../projects/biochar/index.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../projects/biochar/biochar.jpg" class="thumbnail-image card-img" style="height: 100;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Biochar and Drought Resilience in Agricultural Production
+</h5>
+<div class="card-text listing-description delink">
+In many parts of U.S. agricultural production is heavily reliant on irrigation. Years of massive groundwater pumping has led to severe aquifer depletion. One of the…
 </div>
 <div class="card-attribution card-text-small start">
 <div class="listing-author">

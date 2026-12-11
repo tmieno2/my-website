@@ -31,6 +31,13 @@
     "type": "Ph.D."
   },
   {
+    "name": "Rita Khadka",
+    "inst": "UNL",
+    "year_grad": "on-going",
+    "role": "committee member",
+    "type": "Ph.D."
+  },
+  {
     "name": "Mona Mousavi",
     "inst": "UNL",
     "year_grad": "on-going",
@@ -71,21 +78,21 @@
     "inst": "UNL",
     "year_grad": "2016",
     "role": "committee member",
-    "type": "MSc"
+    "type": "M.S."
   },
   {
     "name": "Mike Castle",
     "inst": "UNL",
     "year_grad": "2016",
     "role": "committee member",
-    "type": "MSc"
+    "type": "M.S."
   },
   {
     "name": "Taylor Hackbert",
     "inst": "UNL",
     "year_grad": "2017",
     "role": "co-chair",
-    "type": "MSc",
+    "type": "M.S.",
     "job": "Economist at HDR"
   },
   {
@@ -93,7 +100,7 @@
     "inst": "UNL",
     "year_grad": "2018",
     "role": "co-chair",
-    "type": "MSc",
+    "type": "M.S.",
     "job": "Ph.D. student, University of California Davis"
   },
   {
@@ -101,7 +108,7 @@
     "inst": "UNL",
     "year_grad": "2018",
     "role": "chair",
-    "type": "MSc",
+    "type": "M.S.",
     "job": "Ph.D. student, University of California Davis"
   },
   {
@@ -109,14 +116,14 @@
     "inst": "UNL",
     "year_grad": "2019",
     "role": "chair",
-    "type": "MSc"
+    "type": "M.S."
   },
   {
     "name": "Qianyu Zhang",
     "inst": "UNL",
     "year_grad": "2019",
     "role": "co-chair",
-    "type": "MSc",
+    "type": "M.S.",
     "job": "Data scientist in China"
   },
   {
@@ -124,7 +131,7 @@
     "inst": "UNL",
     "year_grad": "2019",
     "role": "co-chair",
-    "type": "MSc",
+    "type": "M.S.",
     "job": "Data scientist in Thai"
   },
   {
@@ -132,7 +139,7 @@
     "inst": "UNL",
     "year_grad": "2019",
     "role": "chair",
-    "type": "MSc",
+    "type": "M.S.",
     "job": "Ph.D. student, Kansas State University"
   },
   {
@@ -140,7 +147,7 @@
     "inst": "UNL",
     "year_grad": "2019",
     "role": "committee member",
-    "type": "MSc",
+    "type": "M.S.",
     "job": "Associate Economist, ERA Economics"
   },
   {
@@ -148,7 +155,7 @@
     "inst": "UNL",
     "year_grad": "2020",
     "role": "chair",
-    "type": "MSc",
+    "type": "M.S.",
     "job": "Ph.D. student, University of Illinois at Urbana Champaign"
   },
   {
@@ -156,7 +163,7 @@
     "inst": "UNL",
     "year_grad": "2021",
     "role": "chair",
-    "type": "MSc",
+    "type": "M.S.",
     "job": "Ph.D. student, University of Minnesota"
   },
   {
